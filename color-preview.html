@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文青色彩系統預覽</title>
+    
+    <!-- 設計系統 -->
+    <link rel="stylesheet" href="design-system.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    
+    <!-- 字體 -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    
+    <!-- 外部庫 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-background-primary text-text-primary font-body">
+    <div class="container mx-auto px-4 py-20">
+        <h1 class="text-4xl font-display text-text-primary mb-8 text-center">文青色彩系統預覽</h1>
+        
+        <!-- 主色彩 -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-display text-text-primary mb-6">主色彩</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="card text-center">
+                    <div class="w-full h-20 bg-primary-500 rounded-lg mb-3"></div>
+                    <h3 class="font-semibold text-text-primary">咖啡色</h3>
+                    <p class="text-text-muted text-sm">#8b7355</p>
+                </div>
+                <div class="card text-center">
+                    <div class="w-full h-20 bg-secondary-500 rounded-lg mb-3"></div>
+                    <h3 class="font-semibold text-text-primary">森林綠</h3>
+                    <p class="text-text-muted text-sm">#6b8e5a</p>
+                </div>
+                <div class="card text-center">
+                    <div class="w-full h-20 bg-accent-500 rounded-lg mb-3"></div>
+                    <h3 class="font-semibold text-text-primary">淺綠色</h3>
+                    <p class="text-text-muted text-sm">#8fbc8f</p>
+                </div>
+                <div class="card text-center">
+                    <div class="w-full h-20 bg-primary-300 rounded-lg mb-3"></div>
+                    <h3 class="font-semibold text-text-primary">淺咖啡色</h3>
+                    <p class="text-text-muted text-sm">#a68b5b</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 背景色 -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-display text-text-primary mb-6">背景色</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="card text-center">
+                    <div class="w-full h-20 bg-background-primary rounded-lg mb-3 border border-border-color-light"></div>
+                    <h3 class="font-semibold text-text-primary">米白色</h3>
+                    <p class="text-text-muted text-sm">#faf8f5</p>
+                </div>
+                <div class="card text-center">
+                    <div class="w-full h-20 bg-background-secondary rounded-lg mb-3 border border-border-color-light"></div>
+                    <h3 class="font-semibold text-text-primary">淺米色</h3>
+                    <p class="text-text-muted text-sm">#f5f1eb</p>
+                </div>
+                <div class="card text-center">
+                    <div class="w-full h-20 bg-background-tertiary rounded-lg mb-3 border border-border-color-light"></div>
+                    <h3 class="font-semibold text-text-primary">暖米色</h3>
+                    <p class="text-text-muted text-sm">#ede7dc</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 文字色 -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-display text-text-primary mb-6">文字色</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="card">
+                    <h3 class="text-text-primary font-semibold mb-2">主文字</h3>
+                    <p class="text-text-primary">深咖啡色 #3c2e26</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-text-secondary font-semibold mb-2">次文字</h3>
+                    <p class="text-text-secondary">中咖啡色 #5d4e37</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-text-muted font-semibold mb-2">靜音文字</h3>
+                    <p class="text-text-muted">咖啡色 #8b7355</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-text-accent font-semibold mb-2">強調文字</h3>
+                    <p class="text-text-accent">森林綠 #6b8e5a</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 組件展示 -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-display text-text-primary mb-6">組件展示</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card">
+                    <h3 class="text-xl font-display text-text-primary mb-4">按鈕組件</h3>
+                    <div class="space-y-4">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-heart mr-2"></i>
+                            主要按鈕
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-star mr-2"></i>
+                            次要按鈕
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-display text-text-primary mb-4">徽章組件</h3>
+                    <div class="space-y-4">
+                        <div class="badge badge-primary">
+                            <i class="fas fa-tag mr-1"></i>
+                            主要徽章
+                        </div>
+                        <div class="badge badge-secondary">
+                            <i class="fas fa-bookmark mr-1"></i>
+                            次要徽章
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 測驗選項展示 -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-display text-text-primary mb-6">測驗選項展示</h2>
+            <div class="card">
+                <div class="space-y-4">
+                    <div class="quiz-option">
+                        <i class="fas fa-shield-alt text-text-accent mr-3"></i>
+                        A. 我比較保守，只願意嘗試傳統的方式
+                    </div>
+                    <div class="quiz-option">
+                        <i class="fas fa-search text-text-accent mr-3"></i>
+                        B. 我願意嘗試，但需要先了解清楚再做決定
+                    </div>
+                    <div class="quiz-option">
+                        <i class="fas fa-star text-text-accent mr-3"></i>
+                        C. 我對新體驗很感興趣，只要安全就願意嘗試
+                    </div>
+                    <div class="quiz-option">
+                        <i class="fas fa-rocket text-text-accent mr-3"></i>
+                        D. 我願意嘗試各種體驗，只要不傷害身體就好
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 漸變展示 -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-display text-text-primary mb-6">漸變展示</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="card text-center">
+                    <div class="w-full h-20 bg-gradient-primary rounded-lg mb-3"></div>
+                    <h3 class="font-semibold text-text-primary">主漸變</h3>
+                    <p class="text-text-muted text-sm">咖啡色 → 森林綠</p>
+                </div>
+                <div class="card text-center">
+                    <div class="w-full h-20 bg-gradient-accent rounded-lg mb-3"></div>
+                    <h3 class="font-semibold text-text-primary">強調漸變</h3>
+                    <p class="text-text-muted text-sm">淺綠色 → 森林綠</p>
+                </div>
+                <div class="card text-center">
+                    <div class="w-full h-20 text-gradient rounded-lg mb-3 flex items-center justify-center text-2xl font-display">
+                        文字漸變
+                    </div>
+                    <h3 class="font-semibold text-text-primary">文字漸變</h3>
+                    <p class="text-text-muted text-sm">咖啡色 → 森林綠</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="text-center">
+            <a href="index.html" class="btn btn-primary">
+                <i class="fas fa-arrow-left mr-2"></i>
+                回到首頁
+            </a>
+        </div>
+    </div>
+</body>
+</html>

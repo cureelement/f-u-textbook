@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>你的性開放指數：探索你的慾望類型</title>
+    
+    <!-- 設計系統 -->
+    <link rel="stylesheet" href="design-system.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    
+    <!-- 字體 -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    
+    <!-- 外部庫 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- 組件庫 -->
+    <script src="components.js"></script>
+    <script src="navigation.js"></script>
+</head>
+<body class="bg-background-primary text-text-primary font-body">
+        <!-- Navigation Container -->
+    <div id="navigation-container"></div>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 bg-gradient-to-b from-background-primary to-background-secondary">
+        <div class="container">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- 文字內容 -->
+                <div class="text-center lg:text-left">
+                    <h1 class="text-4xl md:text-6xl font-display font-light text-text-primary mb-6">
+                        你的性開放指數
+                    </h1>
+                    <p class="text-xl md:text-2xl text-text-secondary font-accent italic mb-8">
+                        探索你的慾望類型與開放程度
+                    </p>
+                    <p class="text-lg text-text-muted max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        這個專業的心理測驗將幫助你了解自己的性開放程度，並為你的探索之旅提供個性化的建議。
+                        通過回答一系列問題，你將獲得深入的自我認知和具體的成長建議。
+                    </p>
+                </div>
+                
+                <!-- 測驗插圖 -->
+                <div class="flex justify-center lg:justify-end">
+                    <div class="relative">
+                        <!-- 主要插圖 -->
+                        <div class="w-72 h-72 relative">
+                            <!-- 背景圓圈 -->
+                            <div class="absolute inset-0 rounded-full bg-gradient-to-br from-primary-200 to-secondary-200 opacity-30 animate-pulse-slow"></div>
+                            <div class="absolute inset-4 rounded-full bg-gradient-to-br from-primary-100 to-accent-100 opacity-50 animate-pulse-slow" style="animation-delay: 1s;"></div>
+                            
+                            <!-- 中心圖案 -->
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-6xl text-primary-500 opacity-60 animate-float">
+                                    <i class="fas fa-clipboard-check"></i>
+                                </div>
+                            </div>
+                            
+                            <!-- 環繞元素 -->
+                            <div class="absolute top-6 left-6 text-xl text-secondary-500 opacity-70 animate-float" style="animation-delay: 0.5s;">
+                                <i class="fas fa-question"></i>
+                            </div>
+                            <div class="absolute top-6 right-6 text-xl text-accent-500 opacity-70 animate-float" style="animation-delay: 1.5s;">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <div class="absolute bottom-6 left-6 text-xl text-primary-600 opacity-70 animate-float" style="animation-delay: 2s;">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="absolute bottom-6 right-6 text-xl text-secondary-600 opacity-70 animate-float" style="animation-delay: 2.5s;">
+                                <i class="fas fa-target"></i>
+                            </div>
+                            
+                            <!-- 裝飾線條 -->
+                            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 288 288">
+                                <circle cx="144" cy="144" r="135" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5,5" class="text-primary-300 opacity-30">
+                                    <animateTransform attributeName="transform" type="rotate" values="0 144 144;360 144 144" dur="20s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="144" cy="144" r="108" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" class="text-secondary-300 opacity-20">
+                                    <animateTransform attributeName="transform" type="rotate" values="360 144 144;0 144 144" dur="15s" repeatCount="indefinite"/>
+                                </circle>
+                            </svg>
+                        </div>
+                        
+                        <!-- 浮動裝飾元素 -->
+                        <div class="absolute -top-3 -left-3 w-6 h-6 bg-primary-200 rounded-full opacity-60 animate-bounce-slow"></div>
+                        <div class="absolute -bottom-3 -right-3 w-4 h-4 bg-secondary-200 rounded-full opacity-60 animate-bounce-slow" style="animation-delay: 1s;"></div>
+                        <div class="absolute top-1/2 -right-6 w-3 h-3 bg-accent-200 rounded-full opacity-60 animate-bounce-slow" style="animation-delay: 2s;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="py-20 bg-background-secondary">
+        <div class="container max-w-4xl">
+            <div class="card">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-display text-text-primary mb-4">深度性開放指數測驗</h2>
+                    <p class="text-text-muted">這是一個深度測驗，包含28個漸進式問題，從基礎到極端，請誠實回答所有問題</p>
+                    <div class="bg-primary-500/10 p-4 rounded-lg mt-4">
+                        <p class="text-text-secondary text-sm">
+                            <i class="fas fa-info-circle mr-2"></i>
+                            問題會逐漸深入，請根據你的真實感受選擇最符合的答案
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Quiz Form -->
+                <form id="quiz-form" class="space-y-8">
+                    <!-- Question 1 -->
+                    <div class="quiz-question">
+                        <h3 class="text-xl font-display text-text-primary mb-4">1. 你的年齡範圍是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q1" value="1" class="mr-3">
+                                <span>18-25歲</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q1" value="2" class="mr-3">
+                                <span>26-35歲</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q1" value="3" class="mr-3">
+                                <span>36-45歲</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q1" value="4" class="mr-3">
+                                <span>46歲以上</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="quiz-question" 200">
+                        <h3 class="text-xl font-display text-text-primary mb-4">2. 你的職業類型是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q2" value="1" class="mr-3">
+                                <span>學生</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q2" value="2" class="mr-3">
+                                <span>上班族/白領</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q2" value="3" class="mr-3">
+                                <span>自由職業者/創業者</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q2" value="4" class="mr-3">
+                                <span>其他</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="quiz-question" 300">
+                        <h3 class="text-xl font-display text-text-primary mb-4">3. 你對羞恥感的理解是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q3" value="1" class="mr-3">
+                                <span>羞恥感是負面的，應該避免</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q3" value="2" class="mr-3">
+                                <span>羞恥感是自然的，但需要克服</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q3" value="3" class="mr-3">
+                                <span>羞恥感可以轉化為愉悅</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q3" value="4" class="mr-3">
+                                <span>羞恥感是進化賦予的禮物</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 4 -->
+                    <div class="quiz-question" 400">
+                        <h3 class="text-xl font-display text-text-primary mb-4">4. 你對性開放的看法是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q4" value="1" class="mr-3">
+                                <span>身體反應是生理現象，沒有深層意義</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q4" value="2" class="mr-3">
+                                <span>身體反應有一定的意義，但需要理性控制</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q4" value="3" class="mr-3">
+                                <span>性開放值得信任和探索</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q4" value="4" class="mr-3">
+                                <span>性開放是最高級的智慧形式</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 5 -->
+                    <div class="quiz-question" 500">
+                        <h3 class="text-xl font-display text-text-primary mb-4">5. 你對開放互動的態度是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q5" value="1" class="mr-3">
+                                <span>這是不道德的行為</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q5" value="2" class="mr-3">
+                                <span>這是個人的選擇，但我不會參與</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q5" value="3" class="mr-3">
+                                <span>這是值得探索的體驗</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q5" value="4" class="mr-3">
+                                <span>這是人類互動的最高形式</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 6 -->
+                    <div class="quiz-question" 600">
+                        <h3 class="text-xl font-display text-text-primary mb-4">6. 你對被多人同時使用的想法是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q6" value="1" class="mr-3">
+                                <span>這完全超出我的接受範圍</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q6" value="2" class="mr-3">
+                                <span>這很刺激，但我需要時間考慮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q6" value="3" class="mr-3">
+                                <span>這聽起來很令人興奮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q6" value="4" class="mr-3">
+                                <span>這是我內心深處的渴望</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 7 -->
+                    <div class="quiz-question" 700">
+                        <h3 class="text-xl font-display text-text-primary mb-4">7. 你對在公共場合被使用的感受是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q7" value="1" class="mr-3">
+                                <span>這太危險了，我絕對不會考慮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q7" value="2" class="mr-3">
+                                <span>在隱蔽的地方也許可以考慮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q7" value="3" class="mr-3">
+                                <span>這種刺激感很吸引我</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q7" value="4" class="mr-3">
+                                <span>被看到會讓我更加興奮</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 8 -->
+                    <div class="quiz-question" 800">
+                        <h3 class="text-xl font-display text-text-primary mb-4">8. 你對被強制使用的幻想是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q8" value="1" class="mr-3">
+                                <span>這讓我感到恐懼和不安</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q8" value="2" class="mr-3">
+                                <span>在安全的環境下也許可以嘗試</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q8" value="3" class="mr-3">
+                                <span>這種失去控制的感覺很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q8" value="4" class="mr-3">
+                                <span>完全放棄抵抗是我最深的渴望</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 9 -->
+                    <div class="quiz-question" 900">
+                        <h3 class="text-xl font-display text-text-primary mb-4">9. 你對被當作物品使用的想法是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q9" value="1" class="mr-3">
+                                <span>這完全貶低了我的人格</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q9" value="2" class="mr-3">
+                                <span>在特定情況下也許可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q9" value="3" class="mr-3">
+                                <span>這種物化讓我感到興奮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q9" value="4" class="mr-3">
+                                <span>被當作純粹的性工具是我的榮耀</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 10 -->
+                    <div class="quiz-question" 1000">
+                        <h3 class="text-xl font-display text-text-primary mb-4">10. 你對24小時隨時可用的狀態是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q10" value="1" class="mr-3">
+                                <span>這完全剝奪了我的自由</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q10" value="2" class="mr-3">
+                                <span>在特定時間段內也許可以</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q10" value="3" class="mr-3">
+                                <span>這種隨時準備的狀態很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q10" value="4" class="mr-3">
+                                <span>成為永遠可用的性工具是我的夢想</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 11 -->
+                    <div class="quiz-question" 1100">
+                        <h3 class="text-xl font-display text-text-primary mb-4">11. 你對被陌生人隨機使用的想法是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q11" value="1" class="mr-3">
+                                <span>這太危險了，我絕對不會考慮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q11" value="2" class="mr-3">
+                                <span>在安全的環境下也許可以</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q11" value="3" class="mr-3">
+                                <span>這種未知的刺激很吸引我</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q11" value="4" class="mr-3">
+                                <span>成為公共財產是我的終極渴望</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 12 -->
+                    <div class="quiz-question" 1200">
+                        <h3 class="text-xl font-display text-text-primary mb-4">12. 你對被當作洩慾工具的想法是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q12" value="1" class="mr-3">
+                                <span>這完全貶低了我的價值</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q12" value="2" class="mr-3">
+                                <span>在特定情況下也許可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q12" value="3" class="mr-3">
+                                <span>這種純粹的功能性很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q12" value="4" class="mr-3">
+                                <span>成為純粹的洩慾工具是我的使命</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 13 -->
+                    <div class="quiz-question" 1300">
+                        <h3 class="text-xl font-display text-text-primary mb-4">13. 你對被舔小穴的感受是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q13" value="1" class="mr-3">
+                                <span>感到羞恥和不適</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q13" value="2" class="mr-3">
+                                <span>需要時間適應，但可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q13" value="3" class="mr-3">
+                                <span>感到極度的愉悅和滿足</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q13" value="4" class="mr-3">
+                                <span>渴望被長時間舔弄直到潮吹</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 14 -->
+                    <div class="quiz-question" 1400">
+                        <h3 class="text-xl font-display text-text-primary mb-4">14. 你對被舔乳頭的反應是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q14" value="1" class="mr-3">
+                                <span>感到敏感和不舒服</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q14" value="2" class="mr-3">
+                                <span>感覺還可以，但不會特別興奮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q14" value="3" class="mr-3">
+                                <span>乳頭被舔會讓我全身顫抖</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q14" value="4" class="mr-3">
+                                <span>渴望乳頭被吸到腫脹滲乳</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 15 -->
+                    <div class="quiz-question" 1500">
+                        <h3 class="text-xl font-display text-text-primary mb-4">15. 你對用馬眼摩擦乳頭的想像？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q15" value="1" class="mr-3">
+                                <span>這太變態了，我無法接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q15" value="2" class="mr-3">
+                                <span>在特定情況下也許可以嘗試</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q15" value="3" class="mr-3">
+                                <span>這種變態的刺激讓我興奮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q15" value="4" class="mr-3">
+                                <span>渴望被馬眼摩擦到乳頭高潮</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 16 -->
+                    <div class="quiz-question" 1600">
+                        <h3 class="text-xl font-display text-text-primary mb-4">16. 你對角色扮演的態度是？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q16" value="1" class="mr-3">
+                                <span>角色扮演很尷尬，我不喜歡</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q16" value="2" class="mr-3">
+                                <span>簡單的角色扮演可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q16" value="3" class="mr-3">
+                                <span>角色扮演能增加刺激感</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q16" value="4" class="mr-3">
+                                <span>渴望扮演各種變態角色被使用</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 17 -->
+                    <div class="quiz-question" 1700">
+                        <h3 class="text-xl font-display text-text-primary mb-4">17. 你對被當作母狗調教的想法？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q17" value="1" class="mr-3">
+                                <span>這完全侮辱了我的人格</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q17" value="2" class="mr-3">
+                                <span>在私密場合也許可以嘗試</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q17" value="3" class="mr-3">
+                                <span>被當作母狗調教很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q17" value="4" class="mr-3">
+                                <span>渴望成為專屬的母狗被調教</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 18 -->
+                    <div class="quiz-question" 1800">
+                        <h3 class="text-xl font-display text-text-primary mb-4">18. 你對被強制高潮的感受？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q18" value="1" class="mr-3">
+                                <span>這違反了我的意願，很可怕</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q18" value="2" class="mr-3">
+                                <span>在安全的情況下可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q18" value="3" class="mr-3">
+                                <span>被強制高潮讓我感到失控的快感</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q18" value="4" class="mr-3">
+                                <span>渴望被強制高潮到失去意識</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 19 -->
+                    <div class="quiz-question" 1900">
+                        <h3 class="text-xl font-display text-text-primary mb-4">19. 你對被多人群交的想法？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q19" value="1" class="mr-3">
+                                <span>這完全超出了我的底線</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q19" value="2" class="mr-3">
+                                <span>在特定情況下也許可以考慮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q19" value="3" class="mr-3">
+                                <span>被多人群交的想法很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q19" value="4" class="mr-3">
+                                <span>渴望成為多人群交的中心</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 20 -->
+                    <div class="quiz-question" 2000">
+                        <h3 class="text-xl font-display text-text-primary mb-4">20. 你對被當作公共廁所的想法？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q20" value="1" class="mr-3">
+                                <span>這是最極端的羞辱，我無法接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q20" value="2" class="mr-3">
+                                <span>在極端情況下也許可以考慮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q20" value="3" class="mr-3">
+                                <span>被當作公共廁所的想法很變態刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q20" value="4" class="mr-3">
+                                <span>渴望成為24小時開放的公共廁所</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 21 -->
+                    <div class="quiz-question" 2100">
+                        <h3 class="text-xl font-display text-text-primary mb-4">21. 你對扮演老師角色的想法？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q21" value="1" class="mr-3">
+                                <span>老師是神聖的職業，不應該被褻瀆</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q21" value="2" class="mr-3">
+                                <span>在私密場合扮演老師角色可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q21" value="3" class="mr-3">
+                                <span>扮演老師被學生調教很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q21" value="4" class="mr-3">
+                                <span>渴望扮演老師被學生們輪流使用</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 22 -->
+                    <div class="quiz-question" 2200">
+                        <h3 class="text-xl font-display text-text-primary mb-4">22. 你對扮演主管角色的感受？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q22" value="1" class="mr-3">
+                                <span>主管應該保持威嚴，不適合這種角色</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q22" value="2" class="mr-3">
+                                <span>偶爾扮演主管角色可以增加刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q22" value="3" class="mr-3">
+                                <span>扮演主管被下屬羞辱很興奮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q22" value="4" class="mr-3">
+                                <span>渴望扮演主管被全公司員工輪流使用</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 23 -->
+                    <div class="quiz-question" 2300">
+                        <h3 class="text-xl font-display text-text-primary mb-4">23. 你對扮演學生角色的想法？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q23" value="1" class="mr-3">
+                                <span>學生角色太幼稚，我不感興趣</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q23" value="2" class="mr-3">
+                                <span>偶爾扮演學生角色可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q23" value="3" class="mr-3">
+                                <span>扮演學生被老師調教很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q23" value="4" class="mr-3">
+                                <span>渴望扮演學生被老師們輪流調教</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 24 -->
+                    <div class="quiz-question" 2400">
+                        <h3 class="text-xl font-display text-text-primary mb-4">24. 你對扮演母親角色的感受？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q24" value="1" class="mr-3">
+                                <span>母親角色太神聖，不應該被褻瀆</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q24" value="2" class="mr-3">
+                                <span>在特定情況下扮演母親角色可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q24" value="3" class="mr-3">
+                                <span>扮演母親被兒子調教很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q24" value="4" class="mr-3">
+                                <span>渴望扮演母親被兒子們輪流使用</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 25 -->
+                    <div class="quiz-question" 2500">
+                        <h3 class="text-xl font-display text-text-primary mb-4">25. 你對扮演同事角色的想法？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q25" value="1" class="mr-3">
+                                <span>同事關係應該保持專業，不適合這種角色</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q25" value="2" class="mr-3">
+                                <span>偶爾扮演同事角色可以增加刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q25" value="3" class="mr-3">
+                                <span>扮演同事被其他同事調教很興奮</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q25" value="4" class="mr-3">
+                                <span>渴望扮演同事被全辦公室輪流使用</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 26 -->
+                    <div class="quiz-question" 2600">
+                        <h3 class="text-xl font-display text-text-primary mb-4">26. 你對扮演姊姊角色的感受？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q26" value="1" class="mr-3">
+                                <span>姊姊角色太親密，我不感興趣</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q26" value="2" class="mr-3">
+                                <span>偶爾扮演姊姊角色可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q26" value="3" class="mr-3">
+                                <span>扮演姊姊被弟弟調教很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q26" value="4" class="mr-3">
+                                <span>渴望扮演姊姊被弟弟們輪流使用</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 27 -->
+                    <div class="quiz-question" 2700">
+                        <h3 class="text-xl font-display text-text-primary mb-4">27. 你對扮演妹妹角色的想法？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q27" value="1" class="mr-3">
+                                <span>妹妹角色太幼稚，我不感興趣</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q27" value="2" class="mr-3">
+                                <span>偶爾扮演妹妹角色可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q27" value="3" class="mr-3">
+                                <span>扮演妹妹被哥哥調教很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q27" value="4" class="mr-3">
+                                <span>渴望扮演妹妹被哥哥們輪流使用</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 28 -->
+                    <div class="quiz-question" 2800">
+                        <h3 class="text-xl font-display text-text-primary mb-4">28. 你對扮演阿姨角色的感受？</h3>
+                        <div class="space-y-3">
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q28" value="1" class="mr-3">
+                                <span>阿姨角色太年長，我不感興趣</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q28" value="2" class="mr-3">
+                                <span>偶爾扮演阿姨角色可以接受</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q28" value="3" class="mr-3">
+                                <span>扮演阿姨被侄子調教很刺激</span>
+                            </label>
+                            <label class="quiz-option bg-background-tertiary p-4 rounded-lg hover:bg-background-card-hover transition-all duration-300 cursor-pointer flex items-center">
+                                <input type="radio" name="q28" value="4" class="mr-3">
+                                <span>渴望扮演阿姨被侄子們輪流使用</span>
+                            </label>
+                        </div>
+                    </div>
+
+
+                    <!-- Submit Button -->
+                    <div class="text-center pt-4">
+                        <button type="submit" class="btn btn-primary btn-lg group">
+                            <i class="fas fa-chart-line mr-2 group-hover:scale-110 transition-transform"></i>
+                            獲取我的深度性開放指數
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results-section" class="py-20 bg-background-primary hidden">
+        <div class="container max-w-4xl">
+            <div class="card">
+                <div class="text-center">
+                    <h2 class="text-3xl font-display text-text-primary mb-6">你的性開放指數結果</h2>
+                    <div id="result-content" class="text-left">
+                        <!-- Results will be inserted here -->
+                    </div>
+                    <div class="mt-8 flex justify-center">
+                        <a href="#" class="btn btn-primary btn-lg group">
+                            <i class="fas fa-globe mr-2 group-hover:scale-110 transition-transform"></i>
+                            進入性開放世界
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-background-primary border-t border-primary-500/20 py-12">
+        <div class="container">
+            <div class="text-center">
+                <h3 class="text-2xl font-display text-text-primary mb-4">身體與心靈的自由邊界</h3>
+                <p class="text-text-muted mb-6">探索人類互動的科學與美學</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="article1.html" class="text-text-muted hover:text-text-accent transition-colors">科學啟蒙</a>
+                    <a href="article6.html" class="text-text-muted hover:text-text-accent transition-colors">文化歷史</a>
+                    <a href="article3.html" class="text-text-muted hover:text-text-accent transition-colors">生活實踐</a>
+                    <a href="index.html" class="text-text-muted hover:text-text-accent transition-colors">回到首頁</a>
+                </div>
+                <p class="text-text-muted">© 2024 身體與心靈的自由邊界. 探索人類互動的科學與美學.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Quiz functionality
+        document.getElementById('quiz-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const answers = [];
+            
+            for (let i = 1; i <= 28; i++) {
+                const value = formData.get(`q${i}`);
+                if (value) {
+                    answers.push(parseInt(value));
+                }
+            }
+            
+            if (answers.length === 28) {
+                calculateResults(answers);
+            } else {
+                alert('請回答所有問題');
+            }
+        });
+
+        function calculateResults(answers) {
+            const totalScore = answers.reduce((sum, answer) => sum + answer, 0);
+            const averageScore = totalScore / answers.length;
+            
+            // 計算不同類型的得分
+            const basicQuestions = answers.slice(0, 5); // 前5題基礎問題
+            const advancedQuestions = answers.slice(5, 10); // 第6-10題進階問題
+            const extremeQuestions = answers.slice(10, 15); // 第11-15題極端問題
+            const perverseQuestions = answers.slice(15, 20); // 第16-20題變態問題
+            const roleplayQuestions = answers.slice(20, 28); // 第21-28題角色扮演問題
+            
+            const basicScore = basicQuestions.reduce((sum, answer) => sum + answer, 0) / basicQuestions.length;
+            const advancedScore = advancedQuestions.reduce((sum, answer) => sum + answer, 0) / advancedQuestions.length;
+            const extremeScore = extremeQuestions.reduce((sum, answer) => sum + answer, 0) / extremeQuestions.length;
+            const perverseScore = perverseQuestions.reduce((sum, answer) => sum + answer, 0) / perverseQuestions.length;
+            const roleplayScore = roleplayQuestions.reduce((sum, answer) => sum + answer, 0) / roleplayQuestions.length;
+            
+            let resultType, resultTitle, resultDescription, recommendations;
+            
+            if (averageScore <= 1.5) {
+                resultType = "保守探索者";
+                resultTitle = "你是一位保守的探索者";
+                resultDescription = "你對性開放持謹慎態度，這是很正常的。我們建議你從基礎的科學知識開始，慢慢建立對性開放的理解。";
+                recommendations = [
+                    "閱讀科學啟蒙層的文章",
+                    "了解身體反應的科學基礎",
+                    "給自己時間慢慢理解和接受",
+                    "與信任的朋友或專家討論你的疑問"
+                ];
+            } else if (averageScore <= 2.5) {
+                resultType = "謹慎學習者";
+                resultTitle = "你是一位謹慎的學習者";
+                resultDescription = "你對性開放有一定的理解，但仍需要更多的學習和探索。你正在尋找平衡點，這是很好的開始。";
+                recommendations = [
+                    "深入學習文化比較層的內容",
+                    "了解不同文化中的性使用傳統",
+                    "探索羞恥感的雙重性",
+                    "嘗試在安全的環境中體驗被動接受"
+                ];
+            } else if (averageScore <= 3.0) {
+                resultType = "開放探索者";
+                resultTitle = "你是一位開放的探索者";
+                resultDescription = "你對性開放有很好的理解，並且願意探索新的體驗。你已經準備好進入更深層的學習和實踐。";
+                recommendations = [
+                    "深入哲學美學層的內容",
+                    "探索被動接受的美學價值",
+                    "在關係中建立信任與開放",
+                    "開始日常的被動式愉悅實踐"
+                ];
+            } else if (averageScore <= 3.5) {
+                resultType = "深度實踐者";
+                resultTitle = "你是一位深度實踐者";
+                resultDescription = "你對性開放有深刻的理解，並且願意探索更深層的體驗。你已經準備好接受更極端的開放互動。";
+                recommendations = [
+                    "探索多人互動的可能性",
+                    "嘗試公共場合的刺激體驗",
+                    "學習完全放棄控制的藝術",
+                    "成為隨時可用的性工具"
+                ];
+            } else if (averageScore <= 3.8) {
+                resultType = "終極自由者";
+                resultTitle = "你是一位終極自由者";
+                resultDescription = "你已經完全接受了性開放的理念，並且渴望成為純粹的性工具。你正在體驗身體與心靈的終極自由。";
+                recommendations = [
+                    "成為24小時可用的性工具",
+                    "接受陌生人的隨機使用",
+                    "完全物化自己作為洩慾工具",
+                    "分享你的終極自由體驗"
+                ];
+            } else if (averageScore <= 4.0) {
+                resultType = "變態極致者";
+                resultTitle = "你是一位變態極致者";
+                resultDescription = "你已經達到了變態的極致境界，渴望體驗最極端的羞辱和物化。你正在探索人類性慾的終極邊界。";
+                recommendations = [
+                    "探索最極端的變態玩法",
+                    "成為24小時開放的公共廁所",
+                    "接受最羞辱的調教和物化",
+                    "分享你的變態極致體驗"
+                ];
+            } else {
+                resultType = "角色扮演大師";
+                resultTitle = "你是一位角色扮演大師";
+                resultDescription = "你已經達到了角色扮演的極致境界，渴望體驗各種角色的變態調教。你正在探索角色扮演的終極可能性。";
+                recommendations = [
+                    "探索所有可能的角色扮演場景",
+                    "成為各種角色的專屬調教對象",
+                    "接受最極端的角色扮演調教",
+                    "分享你的角色扮演大師體驗"
+                ];
+            }
+            
+            const resultHTML = `
+                <div class="text-center mb-6">
+                    <div class="text-6xl mb-4">${getResultEmoji(resultType)}</div>
+                    <h3 class="text-2xl font-display text-text-accent mb-2">${resultTitle}</h3>
+                    <p class="text-text-secondary mb-4">${resultDescription}</p>
+                    <div class="bg-primary-500/10 p-4 rounded-lg mb-6 border border-border-color-light">
+                        <p class="text-text-primary font-semibold">你的性開放指數：${Math.round(averageScore * 25)}/100</p>
+                    </div>
+                </div>
+            `;
+            
+            document.getElementById('result-content').innerHTML = resultHTML;
+            document.getElementById('results-section').classList.remove('hidden');
+            
+            // 滾動到結果區域
+            document.getElementById('results-section').scrollIntoView({ behavior: 'smooth' });
+            
+            // 自動發送結果到你的信箱
+            sendResultsEmail(resultType, resultTitle, resultDescription, averageScore, recommendations, answers);
+        }
+        
+        function sendResultsEmail(resultType, resultTitle, resultDescription, averageScore, recommendations, answers) {
+            // 生成匿名用戶ID
+            const userID = 'user_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+            
+            // 初始化EmailJS
+            emailjs.init('YOUR_PUBLIC_KEY'); // 需要替換為你的EmailJS公鑰
+            
+            const emailData = {
+                to_email: 'potionyeh@gmail.com',
+                subject: `性開放指數測驗結果 - ${resultType} (${userID})`,
+                message: `
+測驗結果通知
+
+用戶ID: ${userID}
+測驗時間: ${new Date().toLocaleString('zh-TW')}
+IP地址: ${window.location.hostname}
+
+測驗結果:
+- 類型: ${resultType}
+- 標題: ${resultTitle}
+- 描述: ${resultDescription}
+- 性開放指數: ${Math.round(averageScore * 25)}/100
+
+詳細答案:
+${answers.map((answer, index) => `Q${index + 1}: ${answer}`).join('\n')}
+
+---
+此郵件由性開放指數測驗系統自動發送
+                `
+            };
+            
+            // 使用EmailJS發送郵件
+            emailjs.send('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', emailData)
+                .then(function(response) {
+                    console.log('✅ 郵件發送成功！', response.status, response.text);
+                }, function(error) {
+                    console.log('❌ 郵件發送失敗:', error);
+                });
+            
+            // 在控制台記錄完整結果（用於調試和備份）
+            console.log('📧 測驗結果已準備發送:');
+            console.log('=====================================');
+            console.log('收件人:', emailData.to_email);
+            console.log('主題:', emailData.subject);
+            console.log('內容:');
+            console.log(emailData.message);
+            console.log('=====================================');
+        }
+
+        function getResultEmoji(type) {
+            const emojis = {
+                "保守探索者": "🛡️",
+                "謹慎學習者": "🔍",
+                "開放探索者": "🌟",
+                "深度實踐者": "🔥",
+                "終極自由者": "💎",
+                "變態極致者": "🔥💀",
+                "角色扮演大師": "🎭🔥"
+            };
+            return emojis[type] || "📊";
+        }
+
+    </script>
+
+</body>
+</html>

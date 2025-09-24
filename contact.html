@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>匿名提問箱：安全探索你的疑問</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['Playfair Display', 'serif'],
+                        'body': ['Inter', 'sans-serif'],
+                        'accent': ['Cormorant Garamond', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-900 text-gray-100 font-body">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-gray-900/95 backdrop-blur-sm border-b border-yellow-500/20 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-display font-bold bg-gradient-to-r from-yellow-400 to-yellow-600 bg-clip-text text-transparent">
+                        身體與心靈的自由邊界
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <a href="index.html" class="text-yellow-400 hover:text-yellow-300 px-3 py-2 text-sm font-medium transition-colors">← 返回首頁</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="pt-20 pb-16 bg-gradient-to-b from-gray-900 to-gray-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-block bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold mb-4">匿名提問</div>
+            <h1 class="text-3xl md:text-5xl font-display font-light text-white mb-6">
+                匿名提問箱
+            </h1>
+            <p class="text-lg text-gray-400 font-accent italic">安全探索你的疑問</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-gray-800 p-8 rounded-xl mb-8">
+            <p class="text-lg text-gray-300 mb-6">親愛的朋友，我們理解你可能有很多疑問和困惑。在這個安全的空間中，你可以匿名提出任何關於身體、慾望、互動的問題，我們將用專業的角度為你解答。</p>
+
+            <div class="bg-yellow-500/10 border-l-4 border-yellow-500 p-6 rounded-lg mb-8">
+                <p class="text-yellow-400 font-accent text-xl italic text-center">
+                    "你的疑問是成長的開始，我們在這裡為你提供安全的探索空間。"
+                </p>
+            </div>
+
+            <form class="space-y-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-2">你的問題類型</label>
+                    <select class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-100 focus:border-yellow-500 focus:outline-none">
+                        <option>科學與生理</option>
+                        <option>心理與情感</option>
+                        <option>關係與互動</option>
+                        <option>文化與社會</option>
+                        <option>實踐與技巧</option>
+                        <option>其他</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-2">你的問題</label>
+                    <textarea class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-100 focus:border-yellow-500 focus:outline-none h-32" placeholder="請詳細描述你的疑問，我們將為你提供專業的解答..."></textarea>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-2">你的年齡範圍（可選）</label>
+                    <select class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-100 focus:border-yellow-500 focus:outline-none">
+                        <option>不提供</option>
+                        <option>18-25歲</option>
+                        <option>26-35歲</option>
+                        <option>36-45歲</option>
+                        <option>46-55歲</option>
+                        <option>55歲以上</option>
+                    </select>
+                </div>
+
+                <div class="flex items-center">
+                    <input type="checkbox" class="w-4 h-4 text-yellow-500 bg-gray-700 border-gray-600 rounded focus:ring-yellow-500">
+                    <label class="ml-2 text-sm text-gray-300">我同意匿名提交，並理解這是一個安全的探索空間</label>
+                </div>
+
+                <button type="submit" class="w-full bg-gradient-to-r from-yellow-500 to-yellow-600 text-gray-900 font-semibold px-8 py-4 rounded-lg hover:from-yellow-600 hover:to-yellow-700 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg">
+                    匿名提交問題
+                </button>
+            </form>
+
+            <div class="mt-8 p-6 bg-gray-700 rounded-lg">
+                <h3 class="text-xl font-display text-yellow-400 mb-4">常見問題</h3>
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="text-white font-medium mb-2">Q: 我的問題會被保密嗎？</h4>
+                        <p class="text-gray-400 text-sm">A: 是的，所有問題都是完全匿名的，我們不會收集任何個人信息，也不會與第三方分享。</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-medium mb-2">Q: 多久能收到回覆？</h4>
+                        <p class="text-gray-400 text-sm">A: 我們會在24-48小時內回覆你的問題，回覆將發布在我們的常見問題頁面中。</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-medium mb-2">Q: 可以問什麼類型的問題？</h4>
+                        <p class="text-gray-400 text-sm">A: 你可以問任何關於身體、慾望、互動、關係的問題，我們會用專業的角度為你解答。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('感謝你的提問！我們將在24-48小時內為你提供專業的解答。');
+        });
+    </script>
+</body>
+</html>

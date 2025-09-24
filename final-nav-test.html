@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>最終導航測試</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="design-system.css" rel="stylesheet">
+    <script src="components.js"></script>
+    <script src="navigation.js"></script>
+</head>
+<body class="bg-background-primary text-text-primary font-body">
+    <!-- Navigation Container -->
+    <div id="navigation-container"></div>
+
+    <!-- Test Content -->
+    <div class="container mx-auto px-6 py-20">
+        <h1 class="text-4xl font-display text-text-primary mb-8">最終導航測試</h1>
+        <div class="bg-secondary-700 p-6 rounded-xl">
+            <h2 class="text-2xl font-display text-text-primary mb-4">測試結果</h2>
+            <div id="test-result" class="text-text-muted">
+                <p>正在檢查導航組件...</p>
+            </div>
+        </div>
+        
+        <div class="mt-8 bg-primary-500/10 p-6 rounded-xl">
+            <h3 class="text-xl font-display text-text-primary mb-4">預期結果</h3>
+            <ul class="text-text-secondary space-y-2">
+                <li>✅ 應該看到導航欄在頁面頂部</li>
+                <li>✅ 導航欄應該包含：哲學框架、科學探索、文化歷史、生活實踐、情趣變態玩法、自我測驗</li>
+                <li>✅ 手機版應該有漢堡菜單按鈕</li>
+                <li>✅ 所有連結都應該可以點擊</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // 測試導航組件
+        setTimeout(() => {
+            const navContainer = document.getElementById('navigation-container');
+            const testResult = document.getElementById('test-result');
+            
+            if (navContainer && navContainer.innerHTML.trim() !== '') {
+                const navLinks = navContainer.querySelectorAll('a');
+                testResult.innerHTML = `
+                    <p class="text-green-400">✅ 導航組件載入成功！</p>
+                    <p class="text-text-muted mt-2">找到 ${navLinks.length} 個導航連結</p>
+                    <p class="text-text-muted">導航HTML長度: ${navContainer.innerHTML.length} 字符</p>
+                `;
+            } else {
+                testResult.innerHTML = `
+                    <p class="text-red-400">❌ 導航組件載入失敗！</p>
+                    <p class="text-text-muted mt-2">導航容器內容: "${navContainer ? navContainer.innerHTML : 'null'}"</p>
+                `;
+            }
+        }, 1000);
+    </script>
+</body>
+</html>

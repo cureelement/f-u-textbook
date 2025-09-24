@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自由討論區：開放交流的空間</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['Playfair Display', 'serif'],
+                        'body': ['Inter', 'sans-serif'],
+                        'accent': ['Cormorant Garamond', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-900 text-gray-100 font-body">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-gray-900/95 backdrop-blur-sm border-b border-yellow-500/20 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-display font-bold bg-gradient-to-r from-yellow-400 to-yellow-600 bg-clip-text text-transparent">
+                        身體與心靈的自由邊界
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <a href="index.html" class="text-yellow-400 hover:text-yellow-300 px-3 py-2 text-sm font-medium transition-colors">← 返回首頁</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="pt-20 pb-16 bg-gradient-to-b from-gray-900 to-gray-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-block bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold mb-4">討論區</div>
+            <h1 class="text-3xl md:text-5xl font-display font-light text-white mb-6">
+                自由討論區
+            </h1>
+            <p class="text-lg text-gray-400 font-accent italic">開放交流的空間</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-gray-800 p-8 rounded-xl mb-8">
+            <p class="text-lg text-gray-300 mb-6">親愛的朋友，歡迎來到我們的自由討論區。這是一個安全的環境，你可以在這裡與志同道合的朋友交流，分享想法，互相學習，建立支持網絡。</p>
+
+            <div class="bg-yellow-500/10 border-l-4 border-yellow-500 p-6 rounded-lg mb-8">
+                <p class="text-yellow-400 font-accent text-xl italic text-center">
+                    "在安全的環境中，我們可以自由地探索和分享，共同成長。"
+                </p>
+            </div>
+
+            <!-- Discussion Categories -->
+            <div class="mb-8">
+                <h3 class="text-2xl font-display text-yellow-400 mb-6">討論分類</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-gray-700 p-6 rounded-lg hover:bg-gray-600 transition-colors cursor-pointer">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center text-gray-900 font-bold text-xl">科</div>
+                            <div class="ml-4">
+                                <h4 class="text-white font-medium">科學探索</h4>
+                                <p class="text-gray-400 text-sm">討論生理學、心理學、神經科學相關話題</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-700 p-6 rounded-lg hover:bg-gray-600 transition-colors cursor-pointer">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center text-gray-900 font-bold text-xl">文</div>
+                            <div class="ml-4">
+                                <h4 class="text-white font-medium">文化歷史</h4>
+                                <p class="text-gray-400 text-sm">探討不同文化中的性使用傳統和歷史演進</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-700 p-6 rounded-lg hover:bg-gray-600 transition-colors cursor-pointer">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center text-gray-900 font-bold text-xl">實</div>
+                            <div class="ml-4">
+                                <h4 class="text-white font-medium">生活實踐</h4>
+                                <p class="text-gray-400 text-sm">分享日常實踐經驗和技巧</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-700 p-6 rounded-lg hover:bg-gray-600 transition-colors cursor-pointer">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center text-gray-900 font-bold text-xl">關</div>
+                            <div class="ml-4">
+                                <h4 class="text-white font-medium">關係建立</h4>
+                                <p class="text-gray-400 text-sm">討論如何建立信任和開放互動的關係</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Discussions -->
+            <div class="mb-8">
+                <h3 class="text-2xl font-display text-yellow-400 mb-6">最新討論</h3>
+                <div class="space-y-4">
+                    <div class="bg-gray-700 p-6 rounded-lg">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center text-gray-900 font-bold">A</div>
+                                <div class="ml-4">
+                                    <h4 class="text-white font-medium">匿名用戶A</h4>
+                                    <p class="text-gray-400 text-sm">科學探索 • 2小時前</p>
+                                </div>
+                            </div>
+                            <span class="text-yellow-400 text-sm">15 回覆</span>
+                        </div>
+                        <h5 class="text-white font-medium mb-2">如何理解被動接受時的化學反應？</h5>
+                        <p class="text-gray-400 text-sm">我最近讀了關於多巴胺和催產素的文章，想了解更多關於被動接受時大腦化學反應的細節...</p>
+                    </div>
+
+                    <div class="bg-gray-700 p-6 rounded-lg">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center text-gray-900 font-bold">B</div>
+                                <div class="ml-4">
+                                    <h4 class="text-white font-medium">匿名用戶B</h4>
+                                    <p class="text-gray-400 text-sm">生活實踐 • 5小時前</p>
+                                </div>
+                            </div>
+                            <span class="text-yellow-400 text-sm">8 回覆</span>
+                        </div>
+                        <h5 class="text-white font-medium mb-2">分享我的日常放鬆練習經驗</h5>
+                        <p class="text-gray-400 text-sm">我開始嘗試每天早晨的放鬆練習，感覺對我的情緒管理有很大幫助，想和大家分享一些心得...</p>
+                    </div>
+
+                    <div class="bg-gray-700 p-6 rounded-lg">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center text-gray-900 font-bold">C</div>
+                                <div class="ml-4">
+                                    <h4 class="text-white font-medium">匿名用戶C</h4>
+                                    <p class="text-gray-400 text-sm">關係建立 • 1天前</p>
+                                </div>
+                            </div>
+                            <span class="text-yellow-400 text-sm">12 回覆</span>
+                        </div>
+                        <h5 class="text-white font-medium mb-2">如何與伴侶建立深層的信任關係？</h5>
+                        <p class="text-gray-400 text-sm">我和伴侶想要建立更深入的信任關係，但不知道從哪裡開始，想聽聽大家的建議...</p>
+                    </div>
+
+                    <div class="bg-gray-700 p-6 rounded-lg">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center text-gray-900 font-bold">D</div>
+                                <div class="ml-4">
+                                    <h4 class="text-white font-medium">匿名用戶D</h4>
+                                    <p class="text-gray-400 text-sm">文化歷史 • 2天前</p>
+                                </div>
+                            </div>
+                            <span class="text-yellow-400 text-sm">6 回覆</span>
+                        </div>
+                        <h5 class="text-white font-medium mb-2">不同文化中的性使用傳統比較</h5>
+                        <p class="text-gray-400 text-sm">我對不同文化中的性使用傳統很感興趣，想了解更多關於亞洲和歐洲文化的差異...</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Start New Discussion -->
+            <div class="mb-8">
+                <h3 class="text-2xl font-display text-yellow-400 mb-6">開始新討論</h3>
+                <form class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">討論分類</label>
+                        <select class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-100 focus:border-yellow-500 focus:outline-none">
+                            <option>科學探索</option>
+                            <option>文化歷史</option>
+                            <option>生活實踐</option>
+                            <option>關係建立</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">討論標題</label>
+                        <input type="text" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-100 focus:border-yellow-500 focus:outline-none" placeholder="請輸入討論標題...">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">討論內容</label>
+                        <textarea class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-100 focus:border-yellow-500 focus:outline-none h-32" placeholder="請分享你的想法、疑問或經驗..."></textarea>
+                    </div>
+
+                    <div class="flex items-center">
+                        <input type="checkbox" class="w-4 h-4 text-yellow-500 bg-gray-700 border-gray-600 rounded focus:ring-yellow-500">
+                        <label class="ml-2 text-sm text-gray-300">我同意討論區規則，並理解這是一個安全的交流空間</label>
+                    </div>
+
+                    <button type="submit" class="w-full bg-gradient-to-r from-yellow-500 to-yellow-600 text-gray-900 font-semibold px-8 py-4 rounded-lg hover:from-yellow-600 hover:to-yellow-700 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg">
+                        發布討論
+                    </button>
+                </form>
+            </div>
+
+            <!-- Forum Rules -->
+            <div class="bg-gray-700 p-6 rounded-lg">
+                <h3 class="text-xl font-display text-yellow-400 mb-4">討論區規則</h3>
+                <div class="space-y-3 text-gray-300 text-sm">
+                    <p>• 尊重所有參與者，保持友善和包容的態度</p>
+                    <p>• 分享真實的經驗和想法，避免虛假信息</p>
+                    <p>• 保護個人隱私，不要分享個人身份信息</p>
+                    <p>• 遵守法律法規，不分享違法內容</p>
+                    <p>• 鼓勵建設性的討論，避免攻擊性言論</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('感謝你的分享！你的討論將在審核後發布，與其他用戶交流。');
+        });
+
+        // Category click
+        document.querySelectorAll('.bg-gray-700').forEach(category => {
+            category.addEventListener('click', function() {
+                if (this.querySelector('h4')) {
+                    const categoryName = this.querySelector('h4').textContent;
+                    alert(`你選擇了「${categoryName}」分類，我們將為你篩選相關討論。`);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

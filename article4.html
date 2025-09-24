@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>羞恥感的雙重性：社會束縛如何轉化為生理愉悅</title>
+    
+    <!-- 設計系統 -->
+    <link rel="stylesheet" href="design-system.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    
+    <!-- 字體 -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    
+    <!-- 外部庫 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- 組件庫 -->
+    <script src="components.js"></script>
+    <script src="navigation.js"></script>
+</head>
+<body class="bg-background-primary text-text-primary font-body">
+        <!-- Navigation Container -->
+    <div id="navigation-container"></div>
+
+    <!-- Article Header -->
+    <section class="pt-20 pb-16 bg-gradient-to-b from-background-primary to-background-secondary">
+        <div class="container">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- 文字內容 -->
+                <div class="text-center lg:text-left" data-aos="fade-right">
+                    <div class="badge badge-primary mb-6">
+                        <i class="fas fa-heart mr-1"></i>心理學
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-display font-light text-text-primary mb-6">
+                        羞恥感的雙重性
+                    </h1>
+                    <p class="text-xl text-text-secondary font-accent italic mb-8">
+                        社會束縛如何轉化為生理愉悅
+                    </p>
+                    <div class="flex justify-center lg:justify-start items-center space-x-4 text-text-muted">
+                        <span><i class="fas fa-clock mr-1"></i>閱讀時間：14分鐘</span>
+                        <span><i class="fas fa-user mr-1"></i>文化比較層</span>
+                    </div>
+                </div>
+                
+                <!-- 文章插圖 -->
+                <div class="flex justify-center lg:justify-end" data-aos="fade-left" data-aos-delay="200">
+                    <div class="relative">
+                        <!-- 主要插圖 -->
+                        <div class="w-64 h-64 relative">
+                            <!-- 背景圓圈 -->
+                            <div class="absolute inset-0 rounded-full bg-gradient-to-br from-primary-200 to-secondary-200 opacity-30 animate-pulse-slow"></div>
+                            <div class="absolute inset-4 rounded-full bg-gradient-to-br from-primary-100 to-accent-100 opacity-50 animate-pulse-slow" style="animation-delay: 1s;"></div>
+                            
+                            <!-- 中心圖案 -->
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-5xl text-primary-500 opacity-60 animate-float">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                            </div>
+                            
+                            <!-- 環繞元素 -->
+                            <div class="absolute top-5 left-5 text-lg text-secondary-500 opacity-70 animate-float" style="animation-delay: 0.5s;">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="absolute top-5 right-5 text-lg text-accent-500 opacity-70 animate-float" style="animation-delay: 1.5s;">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="absolute bottom-5 left-5 text-lg text-primary-600 opacity-70 animate-float" style="animation-delay: 2s;">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="absolute bottom-5 right-5 text-lg text-secondary-600 opacity-70 animate-float" style="animation-delay: 2.5s;">
+                                <i class="fas fa-infinity"></i>
+                            </div>
+                            
+                            <!-- 裝飾線條 -->
+                            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 256 256">
+                                <circle cx="128" cy="128" r="120" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5,5" class="text-primary-300 opacity-30">
+                                    <animateTransform attributeName="transform" type="rotate" values="0 128 128;360 128 128" dur="20s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="128" cy="128" r="96" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" class="text-secondary-300 opacity-20">
+                                    <animateTransform attributeName="transform" type="rotate" values="360 128 128;0 128 128" dur="15s" repeatCount="indefinite"/>
+                                </circle>
+                            </svg>
+                        </div>
+                        
+                        <!-- 浮動裝飾元素 -->
+                        <div class="absolute -top-2 -left-2 w-5 h-5 bg-primary-200 rounded-full opacity-60 animate-bounce-slow"></div>
+                        <div class="absolute -bottom-2 -right-2 w-3 h-3 bg-secondary-200 rounded-full opacity-60 animate-bounce-slow" style="animation-delay: 1s;"></div>
+                        <div class="absolute top-1/2 -right-5 w-2 h-2 bg-accent-200 rounded-full opacity-60 animate-bounce-slow" style="animation-delay: 2s;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <article class="py-20 bg-background-secondary">
+        <div class="container max-w-4xl">
+            <div class="card" data-aos="fade-up">
+                <div class="prose prose-lg max-w-none">
+                    <p class="text-lg text-text-secondary mb-8 font-accent italic">
+                        羞恥感是社會加諸於女性的束縛，但同時也是轉化為深層愉悅的關鍵。當你學會理解羞恥感的雙重性時，你將發現它如何成為你性開放的一部分。
+                    </p>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">羞恥感的社會建構</h2>
+                    <p class="text-text-muted mb-6">
+                        羞恥感並非天生，而是社會建構的產物。從童年開始，女性就被教導要對自己的身體和慾望感到羞恥，這種教導成為了社會控制女性的重要工具。
+                    </p>
+
+                    <div class="bg-primary-500/10 p-6 rounded-xl mb-8 border-l-4 border-primary-500 relative overflow-hidden">
+                        <!-- 背景裝飾 -->
+                        <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                            <i class="fas fa-shield-alt text-primary-500 mr-2"></i>
+                            社會的束縛
+                        </h3>
+                        <p class="text-text-secondary relative z-10">
+                            "好女孩不應該有這些想法"、"你的身體是神聖的，不能被玷污"——這些話語成為了女性內心的枷鎖，讓她們對自己的自然慾望感到羞恥。
+                        </p>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">羞恥感的雙重性</h2>
+                    <p class="text-text-muted mb-6">
+                        然而，心理學研究發現，羞恥感具有雙重性。它既是社會的束縛，也是轉化為深層愉悅的催化劑。當你學會理解這種雙重性時，羞恥感反而成為了你體驗更深層滿足的入口。
+                    </p>
+
+                    <div class="grid grid-2 gap-6 mb-8">
+                        <div class="card card-compact">
+                            <h4 class="text-lg font-display text-text-primary mb-3">
+                                <i class="fas fa-lock text-primary-500 mr-2"></i>
+                                束縛的一面
+                            </h4>
+                            <p class="text-text-muted">
+                                羞恥感限制了你對自己身體和慾望的探索，讓你感到壓抑和不自由。
+                            </p>
+                        </div>
+                        <div class="card card-compact">
+                            <h4 class="text-lg font-display text-text-primary mb-3">
+                                <i class="fas fa-unlock text-primary-500 mr-2"></i>
+                                解放的一面
+                            </h4>
+                            <p class="text-text-muted">
+                                當你學會接受羞恥感時，它反而成為了轉化為深層愉悅的催化劑。
+                            </p>
+                        </div>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">轉化的過程</h2>
+                    <p class="text-text-muted mb-6">
+                        羞恥感的轉化是一個漸進的過程。它需要你重新定義羞恥感的意義，從社會的束縛轉變為個人成長的動力。
+                    </p>
+
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-primary-500 text-background-primary rounded-full flex items-center justify-center font-bold flex-shrink-0">1</div>
+                            <div>
+                                <h4 class="text-lg font-display text-text-primary mb-2">識別羞恥感</h4>
+                                <p class="text-text-muted">學會識別羞恥感的來源，理解它是社會建構的產物，而非你的本質。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-primary-500 text-background-primary rounded-full flex items-center justify-center font-bold flex-shrink-0">2</div>
+                            <div>
+                                <h4 class="text-lg font-display text-text-primary mb-2">接受羞恥感</h4>
+                                <p class="text-text-muted">不再抗拒羞恥感，而是學會與它共處，理解它的雙重性。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-primary-500 text-background-primary rounded-full flex items-center justify-center font-bold flex-shrink-0">3</div>
+                            <div>
+                                <h4 class="text-lg font-display text-text-primary mb-2">轉化羞恥感</h4>
+                                <p class="text-text-muted">將羞恥感轉化為深層愉悅的催化劑，體驗前所未有的滿足感。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">心理學的解釋</h2>
+                    <p class="text-text-muted mb-6">
+                        心理學家發現，羞恥感與愉悅感在大腦中共享相同的神經迴路。當你學會將羞恥感重新定義為一種刺激時，它反而能夠增強你的愉悅體驗。
+                    </p>
+
+                    <div class="bg-secondary-700 p-6 rounded-xl mb-8">
+                        <h4 class="text-lg font-display text-text-primary mb-4">神經科學發現</h4>
+                        <ul class="space-y-2 text-text-muted">
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>羞恥感與愉悅感共享相同的大腦區域</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>適度的羞恥感能夠增強多巴胺的釋放</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>羞恥感的轉化能夠創造更深層的滿足感</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>這種轉化過程具有療癒和解放的效果</li>
+                        </ul>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">實踐的智慧</h2>
+                    <p class="text-text-muted mb-6">
+                        學會與羞恥感共處並將其轉化為愉悅，需要智慧和勇氣。這不是對羞恥感的屈服，而是對它的重新定義和超越。
+                    </p>
+
+                    <div class="bg-primary-500/10 p-6 rounded-xl mb-8 border-l-4 border-primary-500 relative overflow-hidden">
+                        <!-- 背景裝飾 -->
+                        <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                            <i class="fas fa-lightbulb text-primary-500 mr-2"></i>
+                            轉化的智慧
+                        </h3>
+                        <p class="text-text-secondary relative z-10">
+                            羞恥感不是你的敵人，而是你的老師。當你學會傾聽它的教導時，你將發現它如何引導你走向更深層的自我實現和滿足。
+                        </p>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">給讀者的啟示</h2>
+                    <p class="text-text-muted mb-6">
+                        理解羞恥感的雙重性，是每個女性成長的重要一步。它不僅能夠幫助你獲得更深層的愉悅，更能夠讓你重新定義自己與身體的關係。
+                    </p>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-arrow-right text-primary-500 mt-1"></i>
+                            <p class="text-text-muted"><strong>重新定義羞恥感：</strong>將羞恥感從束縛轉變為成長的動力。</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-arrow-right text-primary-500 mt-1"></i>
+                            <p class="text-text-muted"><strong>學會與羞恥感共處：</strong>不要抗拒，而是學會理解和接受。</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-arrow-right text-primary-500 mt-1"></i>
+                            <p class="text-text-muted"><strong>探索轉化的可能性：</strong>在安全的環境中探索羞恥感的轉化。</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-arrow-right text-primary-500 mt-1"></i>
+                            <p class="text-text-muted"><strong>尋求專業指導：</strong>與心理學家或性學專家討論你的疑問。</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-primary p-6 rounded-xl text-center">
+                        <h3 class="text-2xl font-display text-background-primary mb-4">繼續你的探索之旅</h3>
+                        <p class="text-background-primary mb-6">
+                            現在你已經了解了羞恥感的雙重性，準備好探索被動接受的療癒力量了嗎？
+                        </p>
+                        <a href="article5.html" class="btn btn-secondary">
+                            <i class="fas fa-arrow-right mr-2"></i>
+                            探索療癒的力量
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Related Articles -->
+    <section class="py-20 bg-background-primary">
+        <div class="container">
+            <h3 class="text-2xl font-display text-text-primary mb-8 text-center">延伸閱讀</h3>
+            <div class="grid grid-2 gap-8">
+                <a href="article1.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">為什麼你的身體天生渴望被使用？</h4>
+                    <p class="text-text-muted">進化心理學的啟示</p>
+                </a>
+                <a href="article2.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">高潮的化學反應</h4>
+                    <p class="text-text-muted">被使用時你的大腦釋放的幸福荷爾蒙</p>
+                </a>
+                <a href="article3.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">一位女性的開放互動覺醒之旅</h4>
+                    <p class="text-text-muted">從抗拒到渴望</p>
+                </a>
+                <a href="article5.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">被動接受的療癒力量</h4>
+                    <p class="text-text-muted">心理學視角下的你的開放互動</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-background-primary border-t border-primary-500/20 py-12">
+        <div class="container">
+            <div class="text-center">
+                <h3 class="text-2xl font-display text-text-primary mb-4">身體與心靈的自由邊界</h3>
+                <p class="text-text-muted mb-6">探索人類互動的科學與美學</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="index.html" class="text-text-muted hover:text-text-accent transition-colors">回到首頁</a>
+                    <a href="article3.html" class="text-text-muted hover:text-text-accent transition-colors">上一篇</a>
+                    <a href="article5.html" class="text-text-muted hover:text-text-accent transition-colors">下一篇</a>
+                </div>
+                <p class="text-text-muted">© 2024 身體與心靈的自由邊界. 探索人類互動的科學與美學.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

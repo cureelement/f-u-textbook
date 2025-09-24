@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>導航組件測試</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="design-system.css" rel="stylesheet">
+    <script src="navigation.js"></script>
+</head>
+<body class="bg-background-primary text-text-primary">
+    <!-- Navigation Container -->
+    <div id="navigation-container"></div>
+
+    <!-- Test Content -->
+    <div class="container mx-auto px-6 py-20">
+        <h1 class="text-4xl font-display text-text-primary mb-8">導航組件測試頁面</h1>
+        <div class="bg-secondary-700 p-6 rounded-xl">
+            <h2 class="text-2xl font-display text-text-primary mb-4">測試結果</h2>
+            <div id="test-results" class="text-text-muted">
+                <p>正在測試導航組件...</p>
+            </div>
+        </div>
+        
+        <div class="mt-8 bg-primary-500/10 p-6 rounded-xl">
+            <h3 class="text-xl font-display text-text-primary mb-4">組件化導航的優勢</h3>
+            <ul class="text-text-secondary space-y-2">
+                <li>✅ 統一管理：所有頁面的導航欄都從一個組件生成</li>
+                <li>✅ 易於維護：只需要更新 navigation.js 就能更新所有頁面</li>
+                <li>✅ 一致性：確保所有頁面的導航欄完全一致</li>
+                <li>✅ 響應式：自動支持桌面版和手機版導航</li>
+                <li>✅ 可擴展：可以輕鬆添加或移除導航項目</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // 測試導航組件是否正常工作
+        document.addEventListener('DOMContentLoaded', function() {
+            const testResults = document.getElementById('test-results');
+            const navContainer = document.getElementById('navigation-container');
+            
+            if (navContainer && navContainer.innerHTML.trim() !== '') {
+                testResults.innerHTML = `
+                    <p class="text-green-400">✅ 導航組件載入成功！</p>
+                    <p class="text-text-muted mt-2">導航欄已成功渲染到頁面中。</p>
+                `;
+            } else {
+                testResults.innerHTML = `
+                    <p class="text-red-400">❌ 導航組件載入失敗！</p>
+                    <p class="text-text-muted mt-2">請檢查 navigation.js 文件是否正確載入。</p>
+                `;
+            }
+        });
+    </script>
+</body>
+</html>

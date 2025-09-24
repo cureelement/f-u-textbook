@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>被動接受的療癒力量：心理學視角下的你的開放互動</title>
+    
+    <!-- 設計系統 -->
+    <link rel="stylesheet" href="design-system.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    
+    <!-- 字體 -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    
+    <!-- 外部庫 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- 組件庫 -->
+    <script src="components.js"></script>
+    <script src="navigation.js"></script>
+</head>
+<body class="bg-background-primary text-text-primary font-body">
+        <!-- Navigation Container -->
+    <div id="navigation-container"></div>
+
+    <!-- Article Header -->
+    <section class="pt-20 pb-16 bg-gradient-to-b from-background-primary to-background-secondary">
+        <div class="container">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- 文字內容 -->
+                <div class="text-center lg:text-left" data-aos="fade-right">
+                    <div class="badge badge-primary mb-6">
+                        <i class="fas fa-heart mr-1"></i>心理學
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-display font-light text-text-primary mb-6">
+                        被動接受的療癒力量
+                    </h1>
+                    <p class="text-xl text-text-secondary font-accent italic mb-8">
+                        心理學視角下的你的開放互動
+                    </p>
+                    <div class="flex justify-center lg:justify-start items-center space-x-4 text-text-muted">
+                        <span><i class="fas fa-clock mr-1"></i>閱讀時間：16分鐘</span>
+                        <span><i class="fas fa-user mr-1"></i>文化比較層</span>
+                    </div>
+                </div>
+                
+                <!-- 文章插圖 -->
+                <div class="flex justify-center lg:justify-end" data-aos="fade-left" data-aos-delay="200">
+                    <div class="relative">
+                        <!-- 主要插圖 -->
+                        <div class="w-64 h-64 relative">
+                            <!-- 背景圓圈 -->
+                            <div class="absolute inset-0 rounded-full bg-gradient-to-br from-primary-200 to-secondary-200 opacity-30 animate-pulse-slow"></div>
+                            <div class="absolute inset-4 rounded-full bg-gradient-to-br from-primary-100 to-accent-100 opacity-50 animate-pulse-slow" style="animation-delay: 1s;"></div>
+                            
+                            <!-- 中心圖案 -->
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-5xl text-primary-500 opacity-60 animate-float">
+                                    <i class="fas fa-hands"></i>
+                                </div>
+                            </div>
+                            
+                            <!-- 環繞元素 -->
+                            <div class="absolute top-5 left-5 text-lg text-secondary-500 opacity-70 animate-float" style="animation-delay: 0.5s;">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="absolute top-5 right-5 text-lg text-accent-500 opacity-70 animate-float" style="animation-delay: 1.5s;">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="absolute bottom-5 left-5 text-lg text-primary-600 opacity-70 animate-float" style="animation-delay: 2s;">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="absolute bottom-5 right-5 text-lg text-secondary-600 opacity-70 animate-float" style="animation-delay: 2.5s;">
+                                <i class="fas fa-infinity"></i>
+                            </div>
+                            
+                            <!-- 裝飾線條 -->
+                            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 256 256">
+                                <circle cx="128" cy="128" r="120" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5,5" class="text-primary-300 opacity-30">
+                                    <animateTransform attributeName="transform" type="rotate" values="0 128 128;360 128 128" dur="20s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="128" cy="128" r="96" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" class="text-secondary-300 opacity-20">
+                                    <animateTransform attributeName="transform" type="rotate" values="360 128 128;0 128 128" dur="15s" repeatCount="indefinite"/>
+                                </circle>
+                            </svg>
+                        </div>
+                        
+                        <!-- 浮動裝飾元素 -->
+                        <div class="absolute -top-2 -left-2 w-5 h-5 bg-primary-200 rounded-full opacity-60 animate-bounce-slow"></div>
+                        <div class="absolute -bottom-2 -right-2 w-3 h-3 bg-secondary-200 rounded-full opacity-60 animate-bounce-slow" style="animation-delay: 1s;"></div>
+                        <div class="absolute top-1/2 -right-5 w-2 h-2 bg-accent-200 rounded-full opacity-60 animate-bounce-slow" style="animation-delay: 2s;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <article class="py-20 bg-background-secondary">
+        <div class="container max-w-4xl">
+            <div class="card" data-aos="fade-up">
+                <div class="prose prose-lg max-w-none">
+                    <p class="text-lg text-text-secondary mb-8 font-accent italic">
+                        被動接受不僅是一種生理體驗，更是一種深層的心理療癒過程。當你學會完全信任並接受這種狀態時，你將發現它如何成為你心靈成長和療癒的重要途徑。
+                    </p>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">療癒的心理機制</h2>
+                    <p class="text-text-muted mb-6">
+                        心理學研究發現，被動接受具有強大的療癒力量。這種力量來自於它能夠幫助你釋放內心的控制欲，學會信任，並重新連接你與自己身體的關係。
+                    </p>
+
+                    <div class="bg-primary-500/10 p-6 rounded-xl mb-8 border-l-4 border-primary-500 relative overflow-hidden">
+                        <!-- 背景裝飾 -->
+                        <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                            <i class="fas fa-hands"></i>
+                        </div>
+                        <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                            <i class="fas fa-hands text-primary-500 mr-2"></i>
+                            療癒的核心
+                        </h3>
+                        <p class="text-text-secondary relative z-10">
+                            被動接受讓你學會放棄控制，這是一種深層的心理療癒。當你不再需要控制一切時，你就能夠真正地放鬆和療癒。
+                        </p>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">創傷的釋放</h2>
+                    <p class="text-text-muted mb-6">
+                        許多女性在成長過程中經歷過各種形式的創傷，這些創傷往往與身體和性有關。被動接受提供了一個安全的空間，讓你能夠重新體驗身體的愉悅，並釋放過去的創傷。
+                    </p>
+
+                    <div class="grid grid-2 gap-6 mb-8">
+                        <div class="card card-compact">
+                            <h4 class="text-lg font-display text-text-primary mb-3">
+                                <i class="fas fa-shield-alt text-primary-500 mr-2"></i>
+                                安全的空間
+                            </h4>
+                            <p class="text-text-muted">
+                                被動接受創造了一個安全的心理空間，讓你能夠探索和療癒過去的創傷。
+                            </p>
+                        </div>
+                        <div class="card card-compact">
+                            <h4 class="text-lg font-display text-text-primary mb-3">
+                                <i class="fas fa-heart text-primary-500 mr-2"></i>
+                                重新連接
+                            </h4>
+                            <p class="text-text-muted">
+                                通過被動接受，你重新與自己的身體建立健康的關係，恢復對身體的信任。
+                            </p>
+                        </div>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">信任的重建</h2>
+                    <p class="text-text-muted mb-6">
+                        被動接受的核心是信任。當你學會信任你的伴侶，信任你的身體，信任整個過程時，你將發現這種信任如何轉化為深層的療癒力量。
+                    </p>
+
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-primary-500 text-background-primary rounded-full flex items-center justify-center font-bold flex-shrink-0">1</div>
+                            <div>
+                                <h4 class="text-lg font-display text-text-primary mb-2">信任你的身體</h4>
+                                <p class="text-text-muted">學會信任你身體的反應和智慧，理解它知道什麼對你是最好的。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-primary-500 text-background-primary rounded-full flex items-center justify-center font-bold flex-shrink-0">2</div>
+                            <div>
+                                <h4 class="text-lg font-display text-text-primary mb-2">信任你的伴侶</h4>
+                                <p class="text-text-muted">在安全的關係中，學會完全信任你的伴侶，讓自己完全放鬆。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-primary-500 text-background-primary rounded-full flex items-center justify-center font-bold flex-shrink-0">3</div>
+                            <div>
+                                <h4 class="text-lg font-display text-text-primary mb-2">信任整個過程</h4>
+                                <p class="text-text-muted">相信被動接受本身就是一個療癒的過程，不需要強求結果。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">心理學的解釋</h2>
+                    <p class="text-text-muted mb-6">
+                        心理學家發現，被動接受能夠激活大腦中的療癒迴路，釋放內啡肽和其他療癒化學物質，創造深層的心理和生理療癒效果。
+                    </p>
+
+                    <div class="bg-secondary-700 p-6 rounded-xl mb-8">
+                        <h4 class="text-lg font-display text-text-primary mb-4">療癒的科學基礎</h4>
+                        <ul class="space-y-2 text-text-muted">
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>激活副交感神經系統，促進深度放鬆</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>釋放內啡肽，產生自然的止痛和愉悅效果</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>降低皮質醇水平，減少壓力和焦慮</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>增強催產素分泌，促進情感連結和安全感</li>
+                        </ul>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">實踐的智慧</h2>
+                    <p class="text-text-muted mb-6">
+                        被動接受的療癒力量需要在正確的環境和心態下才能發揮。這需要智慧、耐心和對自己的深度理解。
+                    </p>
+
+                    <div class="bg-primary-500/10 p-6 rounded-xl mb-8 border-l-4 border-primary-500 relative overflow-hidden">
+                        <!-- 背景裝飾 -->
+                        <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                            <i class="fas fa-leaf text-primary-500 mr-2"></i>
+                            療癒的智慧
+                        </h3>
+                        <p class="text-text-secondary relative z-10">
+                            被動接受不是被動的屈服，而是主動的選擇。當你選擇信任和放鬆時，你就是在選擇療癒和成長。
+                        </p>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">給讀者的啟示</h2>
+                    <p class="text-text-muted mb-6">
+                        被動接受的療癒力量是每個女性都可以體驗的。它不需要特殊的技巧或條件，只需要你願意信任和放鬆。
+                    </p>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-arrow-right text-primary-500 mt-1"></i>
+                            <p class="text-text-muted"><strong>創造安全的環境：</strong>在信任的關係中探索被動接受的療癒力量。</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-arrow-right text-primary-500 mt-1"></i>
+                            <p class="text-text-muted"><strong>學會完全放鬆：</strong>放下所有的控制和期待，讓自己完全沉浸在當下。</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-arrow-right text-primary-500 mt-1"></i>
+                            <p class="text-text-muted"><strong>信任整個過程：</strong>相信被動接受本身就是療癒，不需要強求特定的結果。</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-arrow-right text-primary-500 mt-1"></i>
+                            <p class="text-text-muted"><strong>尋求專業支持：</strong>如果需要，尋求心理學家或性治療師的專業指導。</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-primary p-6 rounded-xl text-center">
+                        <h3 class="text-2xl font-display text-background-primary mb-4">繼續你的療癒之旅</h3>
+                        <p class="text-background-primary mb-6">
+                            現在你已經了解了被動接受的療癒力量，準備好探索更多關於身體智慧的秘密了嗎？
+                        </p>
+                        <a href="article6.html" class="btn btn-secondary">
+                            <i class="fas fa-arrow-right mr-2"></i>
+                            探索更多智慧
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Related Articles -->
+    <section class="py-20 bg-background-primary">
+        <div class="container">
+            <h3 class="text-2xl font-display text-text-primary mb-8 text-center">延伸閱讀</h3>
+            <div class="grid grid-2 gap-8">
+                <a href="article1.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">為什麼你的身體天生渴望被使用？</h4>
+                    <p class="text-text-muted">進化心理學的啟示</p>
+                </a>
+                <a href="article2.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">高潮的化學反應</h4>
+                    <p class="text-text-muted">被使用時你的大腦釋放的幸福荷爾蒙</p>
+                </a>
+                <a href="article3.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">一位女性的開放互動覺醒之旅</h4>
+                    <p class="text-text-muted">從抗拒到渴望</p>
+                </a>
+                <a href="article4.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">羞恥感的雙重性</h4>
+                    <p class="text-text-muted">社會束縛如何轉化為你的生理愉悅</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-background-primary border-t border-primary-500/20 py-12">
+        <div class="container">
+            <div class="text-center">
+                <h3 class="text-2xl font-display text-text-primary mb-4">身體與心靈的自由邊界</h3>
+                <p class="text-text-muted mb-6">探索人類互動的科學與美學</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="index.html" class="text-text-muted hover:text-text-accent transition-colors">回到首頁</a>
+                    <a href="article4.html" class="text-text-muted hover:text-text-accent transition-colors">上一篇</a>
+                    <a href="article6.html" class="text-text-muted hover:text-text-accent transition-colors">下一篇</a>
+                </div>
+                <p class="text-text-muted">© 2024 身體與心靈的自由邊界. 探索人類互動的科學與美學.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>角色扮演心理學：M/S屬性系統與心理狀態分析</title>
+    
+    <!-- 設計系統 -->
+    <link rel="stylesheet" href="design-system.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    
+    <!-- 字體 -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    
+    <!-- 外部庫 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- 組件庫 -->
+    <script src="components.js"></script>
+    <script src="navigation.js"></script>
+</head>
+<body class="bg-background-primary text-text-primary font-body">
+    <!-- Navigation Container -->
+    <div id="navigation-container"></div>
+
+    <!-- Article Header -->
+    <section class="pt-20 pb-16 bg-gradient-to-b from-background-primary to-background-secondary">
+        <div class="container">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- 文字內容 -->
+                <div class="text-center lg:text-left" data-aos="fade-right">
+                    <div class="badge badge-primary mb-6">
+                        <i class="fas fa-psychology mr-1"></i>角色心理學
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-display font-light text-text-primary mb-6">
+                        M/S屬性系統
+                    </h1>
+                    <p class="text-xl text-text-secondary font-accent italic mb-8">
+                        不同角色的主導與服從屬性如何影響心理狀態與互動內容
+                    </p>
+                    <div class="flex justify-center lg:justify-start items-center space-x-4 text-text-muted">
+                        <span><i class="fas fa-clock mr-1"></i>閱讀時間：30分鐘</span>
+                        <span><i class="fas fa-user mr-1"></i>角色扮演層</span>
+                    </div>
+                </div>
+                
+                <!-- 文章插圖 -->
+                <div class="flex justify-center lg:justify-end" data-aos="fade-left" data-aos-delay="200">
+                    <div class="relative">
+                        <!-- 主要插圖 -->
+                        <div class="w-64 h-64 relative">
+                            <!-- 背景圓圈 -->
+                            <div class="absolute inset-0 rounded-full bg-gradient-to-br from-primary-200 to-secondary-200 opacity-30 animate-pulse-slow"></div>
+                            <div class="absolute inset-4 rounded-full bg-gradient-to-br from-primary-100 to-accent-100 opacity-50 animate-pulse-slow" style="animation-delay: 1s;"></div>
+                            
+                            <!-- 中心圖案 -->
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-5xl text-primary-500 opacity-60 animate-float">
+                                    <i class="fas fa-balance-scale"></i>
+                                </div>
+                            </div>
+                            
+                            <!-- 環繞元素 -->
+                            <div class="absolute top-5 left-5 text-lg text-secondary-500 opacity-70 animate-float" style="animation-delay: 0.5s;">
+                                <i class="fas fa-crown"></i>
+                            </div>
+                            <div class="absolute top-5 right-5 text-lg text-accent-500 opacity-70 animate-float" style="animation-delay: 1.5s;">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="absolute bottom-5 left-5 text-lg text-primary-600 opacity-70 animate-float" style="animation-delay: 2s;">
+                                <i class="fas fa-mask"></i>
+                            </div>
+                            <div class="absolute bottom-5 right-5 text-lg text-secondary-600 opacity-70 animate-float" style="animation-delay: 2.5s;">
+                                <i class="fas fa-gem"></i>
+                            </div>
+                            
+                            <!-- 裝飾線條 -->
+                            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 256 256">
+                                <circle cx="128" cy="128" r="120" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5,5" class="text-primary-300 opacity-30">
+                                    <animateTransform attributeName="transform" type="rotate" values="0 128 128;360 128 128" dur="20s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="128" cy="128" r="96" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" class="text-secondary-300 opacity-20">
+                                    <animateTransform attributeName="transform" type="rotate" values="360 128 128;0 128 128" dur="15s" repeatCount="indefinite"/>
+                                </circle>
+                            </svg>
+                        </div>
+                        
+                        <!-- 浮動裝飾元素 -->
+                        <div class="absolute -top-2 -left-2 w-5 h-5 bg-primary-200 rounded-full opacity-60 animate-bounce-slow"></div>
+                        <div class="absolute -bottom-2 -right-2 w-3 h-3 bg-secondary-200 rounded-full opacity-60 animate-bounce-slow" style="animation-delay: 1s;"></div>
+                        <div class="absolute top-1/2 -right-5 w-2 h-2 bg-accent-200 rounded-full opacity-60 animate-bounce-slow" style="animation-delay: 2s;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <article class="py-20 bg-background-secondary">
+        <div class="container max-w-4xl">
+            <div class="card" data-aos="fade-up">
+                <div class="prose prose-lg max-w-none">
+                    <!-- 引言 -->
+                    <div class="bg-gradient-to-r from-primary-500/10 to-secondary-500/10 p-8 rounded-xl mb-12 border-l-4 border-primary-500">
+                        <h2 class="text-3xl font-display text-text-primary mb-6 text-center">M/S屬性系統理論</h2>
+                        <p class="text-lg text-text-secondary mb-6 font-accent italic text-center">
+                            每個角色都有其獨特的M（Master/主導）和S（Submissive/服從）屬性組合，這些屬性決定了角色的心理狀態、行為模式和互動內容。
+                        </p>
+                        <p class="text-text-muted mb-6">
+                            通過科學分析不同角色的M/S屬性組合，我們可以深入理解角色扮演中的心理動力學，並創造更豐富、更符合心理需求的角色互動體驗。
+                        </p>
+                    </div>
+
+                    <!-- M/S屬性量表 -->
+                    <div class="mb-12">
+                        <h2 class="text-3xl font-display text-text-primary mb-6">M/S屬性量表</h2>
+                        <p class="text-text-muted mb-6">
+                            每個角色的M和S屬性都有一個數值（0-10），其中0代表完全沒有該屬性，10代表該屬性極強。不同的組合會產生不同的心理狀態和互動模式。
+                        </p>
+
+                        <div class="bg-primary-500/5 p-6 rounded-xl mb-6 border-l-4 border-primary-500">
+                            <h3 class="text-xl font-display text-text-primary mb-4">
+                                <i class="fas fa-chart-bar text-primary-500 mr-2"></i>
+                                屬性定義
+                            </h3>
+                            <div class="grid grid-1 md:grid-2 gap-6">
+                                <div>
+                                    <h4 class="text-lg font-display text-text-primary mb-3">
+                                        <i class="fas fa-crown text-primary-500 mr-2"></i>
+                                        M屬性（主導性）
+                                    </h4>
+                                    <ul class="space-y-2 text-text-muted text-sm">
+                                        <li>• 控制慾望強度</li>
+                                        <li>• 決策主導能力</li>
+                                        <li>• 權威感需求</li>
+                                        <li>• 保護慾望</li>
+                                        <li>• 責任承擔意願</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-display text-text-primary mb-3">
+                                        <i class="fas fa-heart text-secondary-500 mr-2"></i>
+                                        S屬性（服從性）
+                                    </h4>
+                                    <ul class="space-y-2 text-text-muted text-sm">
+                                        <li>• 順從慾望強度</li>
+                                        <li>• 被保護需求</li>
+                                        <li>• 依賴性傾向</li>
+                                        <li>• 服務意願</li>
+                                        <li>• 被控制渴望</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 角色類型分析 -->
+                    <div class="mb-12">
+                        <h2 class="text-3xl font-display text-text-primary mb-6">角色類型與M/S屬性分析</h2>
+                        
+                        <!-- 類型1：強勢主導型 -->
+                        <div class="mb-8">
+                            <div class="bg-gradient-to-r from-red-500/10 to-orange-500/10 p-6 rounded-xl border-l-4 border-red-500">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-red-500 text-background-primary rounded-full flex items-center justify-center font-bold text-xl mr-4">1</div>
+                                    <h3 class="text-2xl font-display text-text-primary">強勢主導型角色</h3>
+                                </div>
+                                <div class="grid grid-1 md:grid-2 gap-6 mb-6">
+                                    <div class="bg-red-500/5 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-2">M屬性：9-10</h4>
+                                        <p class="text-text-muted text-sm">極強的控制慾和權威感，喜歡完全掌控局面</p>
+                                    </div>
+                                    <div class="bg-orange-500/5 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-2">S屬性：0-2</h4>
+                                        <p class="text-text-muted text-sm">幾乎沒有服從傾向，極少接受被控制</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="space-y-4">
+                                    <div class="bg-secondary-700 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-user-tie text-red-500 mr-2"></i>
+                                            典型角色範例
+                                        </h4>
+                                        <div class="grid grid-2 gap-3 text-text-muted text-sm">
+                                            <div>• 霸道總裁 (M:10, S:0)</div>
+                                            <div>• 嚴厲教官 (M:9, S:1)</div>
+                                            <div>• 權威醫生 (M:9, S:2)</div>
+                                            <div>• 強勢上司 (M:10, S:0)</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-accent-500/10 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-brain text-accent-500 mr-2"></i>
+                                            心理狀態特徵
+                                        </h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 強烈的控制慾和佔有慾</li>
+                                            <li>• 享受被依賴和被需要的感覺</li>
+                                            <li>• 責任感強，願意承擔保護角色</li>
+                                            <li>• 決策果斷，不喜歡被質疑</li>
+                                            <li>• 在掌控中獲得安全感和滿足感</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="bg-primary-500/10 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-comments text-primary-500 mr-2"></i>
+                                            互動內容特點
+                                        </h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 主動發起和控制所有互動</li>
+                                            <li>• 使用命令式語言和強勢語氣</li>
+                                            <li>• 制定規則和界限</li>
+                                            <li>• 提供保護和安全感</li>
+                                            <li>• 在照顧中展現權威</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 類型2：溫柔主導型 -->
+                        <div class="mb-8">
+                            <div class="bg-gradient-to-r from-blue-500/10 to-cyan-500/10 p-6 rounded-xl border-l-4 border-blue-500">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-blue-500 text-background-primary rounded-full flex items-center justify-center font-bold text-xl mr-4">2</div>
+                                    <h3 class="text-2xl font-display text-text-primary">溫柔主導型角色</h3>
+                                </div>
+                                <div class="grid grid-1 md:grid-2 gap-6 mb-6">
+                                    <div class="bg-blue-500/5 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-2">M屬性：6-8</h4>
+                                        <p class="text-text-muted text-sm">溫和的控制慾，通過關愛展現主導</p>
+                                    </div>
+                                    <div class="bg-cyan-500/5 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-2">S屬性：1-3</h4>
+                                        <p class="text-text-muted text-sm">輕微的服從傾向，偶爾接受被照顧</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="space-y-4">
+                                    <div class="bg-secondary-700 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-user-md text-blue-500 mr-2"></i>
+                                            典型角色範例
+                                        </h4>
+                                        <div class="grid grid-2 gap-3 text-text-muted text-sm">
+                                            <div>• 溫柔醫生 (M:7, S:2)</div>
+                                            <div>• 體貼老師 (M:6, S:3)</div>
+                                            <div>• 關愛父親 (M:8, S:1)</div>
+                                            <div>• 溫暖上司 (M:7, S:2)</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-accent-500/10 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-heart text-accent-500 mr-2"></i>
+                                            心理狀態特徵
+                                        </h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 強烈的保護慾和關愛慾</li>
+                                            <li>• 享受被依賴但不會過度控制</li>
+                                            <li>• 情感豐富，善於表達關懷</li>
+                                            <li>• 願意傾聽和理解對方需求</li>
+                                            <li>• 在照顧中獲得成就感和滿足</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="bg-primary-500/10 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-hands-helping text-primary-500 mr-2"></i>
+                                            互動內容特點
+                                        </h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 溫和的引導和建議</li>
+                                            <li>• 關懷式語言和體貼行為</li>
+                                            <li>• 提供情感支持和安全感</li>
+                                            <li>• 在照顧中展現主導地位</li>
+                                            <li>• 平衡控制與尊重</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 類型3：平衡型 -->
+                        <div class="mb-8">
+                            <div class="bg-gradient-to-r from-green-500/10 to-emerald-500/10 p-6 rounded-xl border-l-4 border-green-500">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-green-500 text-background-primary rounded-full flex items-center justify-center font-bold text-xl mr-4">3</div>
+                                    <h3 class="text-2xl font-display text-text-primary">平衡型角色</h3>
+                                </div>
+                                <div class="grid grid-1 md:grid-2 gap-6 mb-6">
+                                    <div class="bg-green-500/5 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-2">M屬性：4-6</h4>
+                                        <p class="text-text-muted text-sm">適度的主導性，能夠承擔責任</p>
+                                    </div>
+                                    <div class="bg-emerald-500/5 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-2">S屬性：4-6</h4>
+                                        <p class="text-text-muted text-sm">適度的服從性，願意配合和依賴</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="space-y-4">
+                                    <div class="bg-secondary-700 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-balance-scale text-green-500 mr-2"></i>
+                                            典型角色範例
+                                        </h4>
+                                        <div class="grid grid-2 gap-3 text-text-muted text-sm">
+                                            <div>• 平等伴侶 (M:5, S:5)</div>
+                                            <div>• 合作同事 (M:4, S:6)</div>
+                                            <div>• 朋友關係 (M:5, S:5)</div>
+                                            <div>• 團隊夥伴 (M:6, S:4)</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-accent-500/10 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-handshake text-accent-500 mr-2"></i>
+                                            心理狀態特徵
+                                        </h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 靈活適應不同情境</li>
+                                            <li>• 能夠在領導和跟隨間切換</li>
+                                            <li>• 重視平等和相互尊重</li>
+                                            <li>• 善於協商和妥協</li>
+                                            <li>• 在合作中獲得滿足感</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="bg-primary-500/10 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-exchange-alt text-primary-500 mr-2"></i>
+                                            互動內容特點
+                                        </h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 根據情境調整主導/服從角色</li>
+                                            <li>• 平等對話和協商</li>
+                                            <li>• 相互支持和配合</li>
+                                            <li>• 靈活的權力動態</li>
+                                            <li>• 重視雙方的需求和感受</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 類型4：溫柔服從型 -->
+                        <div class="mb-8">
+                            <div class="bg-gradient-to-r from-purple-500/10 to-pink-500/10 p-6 rounded-xl border-l-4 border-purple-500">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-purple-500 text-background-primary rounded-full flex items-center justify-center font-bold text-xl mr-4">4</div>
+                                    <h3 class="text-2xl font-display text-text-primary">溫柔服從型角色</h3>
+                                </div>
+                                <div class="grid grid-1 md:grid-2 gap-6 mb-6">
+                                    <div class="bg-purple-500/5 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-2">M屬性：1-3</h4>
+                                        <p class="text-text-muted text-sm">輕微的主導性，偶爾展現保護慾</p>
+                                    </div>
+                                    <div class="bg-pink-500/5 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-2">S屬性：6-8</h4>
+                                        <p class="text-text-muted text-sm">較強的服從性，享受被照顧和保護</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="space-y-4">
+                                    <div class="bg-secondary-700 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-user-nurse text-purple-500 mr-2"></i>
+                                            典型角色範例
+                                        </h4>
+                                        <div class="grid grid-2 gap-3 text-text-muted text-sm">
+                                            <div>• 溫柔護士 (M:2, S:7)</div>
+                                            <div>• 體貼學生 (M:1, S:8)</div>
+                                            <div>• 關愛女兒 (M:3, S:6)</div>
+                                            <div>• 溫柔助理 (M:2, S:7)</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-accent-500/10 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-heart text-accent-500 mr-2"></i>
+                                            心理狀態特徵
+                                        </h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 強烈的被保護和被照顧需求</li>
+                                            <li>• 享受依賴和順從的感覺</li>
+                                            <li>• 情感敏感，需要安全感</li>
+                                            <li>• 願意為對方付出和服務</li>
+                                            <li>• 在被需要中獲得價值感</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="bg-primary-500/10 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-hands text-primary-500 mr-2"></i>
+                                            互動內容特點
+                                        </h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 主動尋求指導和保護</li>
+                                            <li>• 使用順從和依賴的語言</li>
+                                            <li>• 提供服務和照顧</li>
+                                            <li>• 表達被需要的渴望</li>
+                                            <li>• 在服從中展現愛意</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 類型5：極度服從型 -->
+                        <div class="mb-8">
+                            <div class="bg-gradient-to-r from-indigo-500/10 to-violet-500/10 p-6 rounded-xl border-l-4 border-indigo-500">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-indigo-500 text-background-primary rounded-full flex items-center justify-center font-bold text-xl mr-4">5</div>
+                                    <h3 class="text-2xl font-display text-text-primary">極度服從型角色</h3>
+                                </div>
+                                <div class="grid grid-1 md:grid-2 gap-6 mb-6">
+                                    <div class="bg-indigo-500/5 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-2">M屬性：0-1</h4>
+                                        <p class="text-text-muted text-sm">幾乎沒有主導性，完全依賴他人</p>
+                                    </div>
+                                    <div class="bg-violet-500/5 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-2">S屬性：9-10</h4>
+                                        <p class="text-text-muted text-sm">極強的服從性，渴望被完全控制</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="space-y-4">
+                                    <div class="bg-secondary-700 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-user-slash text-indigo-500 mr-2"></i>
+                                            典型角色範例
+                                        </h4>
+                                        <div class="grid grid-2 gap-3 text-text-muted text-sm">
+                                            <div>• 無助少女 (M:0, S:10)</div>
+                                            <div>• 被動奴隸 (M:1, S:9)</div>
+                                            <div>• 依賴病人 (M:0, S:10)</div>
+                                            <div>• 順從寵物 (M:1, S:9)</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-accent-500/10 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-lock text-accent-500 mr-2"></i>
+                                            心理狀態特徵
+                                        </h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 極強的被控制渴望</li>
+                                            <li>• 完全依賴他人的決策</li>
+                                            <li>• 在服從中獲得安全感</li>
+                                            <li>• 渴望被擁有和支配</li>
+                                            <li>• 在被控制中體驗自由</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="bg-primary-500/10 p-4 rounded-lg">
+                                        <h4 class="text-lg font-display text-text-primary mb-3">
+                                            <i class="fas fa-handcuffs text-primary-500 mr-2"></i>
+                                            互動內容特點
+                                        </h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 完全接受對方的控制</li>
+                                            <li>• 使用極度順從的語言</li>
+                                            <li>• 主動尋求被支配</li>
+                                            <li>• 在服從中表達愛意</li>
+                                            <li>• 渴望被擁有和標記</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 互動組合分析 -->
+                    <div class="mb-12">
+                        <h2 class="text-3xl font-display text-text-primary mb-6">M/S屬性組合的互動效果</h2>
+                        <p class="text-text-muted mb-6">
+                            不同M/S屬性組合的角色在互動時會產生不同的化學反應和心理狀態。以下是幾種典型的組合分析：
+                        </p>
+
+                        <div class="space-y-6">
+                            <!-- 組合1：強勢主導 + 極度服從 -->
+                            <div class="bg-gradient-to-r from-red-500/10 to-indigo-500/10 p-6 rounded-xl border border-red-500/20">
+                                <h3 class="text-xl font-display text-text-primary mb-4">
+                                    <i class="fas fa-fire text-red-500 mr-2"></i>
+                                    強勢主導型 (M:10, S:0) × 極度服從型 (M:0, S:10)
+                                </h3>
+                                <div class="grid grid-1 md:grid-2 gap-6">
+                                    <div>
+                                        <h4 class="text-lg font-display text-text-primary mb-3">互動特點</h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 極強的權力對比</li>
+                                            <li>• 完全的控制與服從</li>
+                                            <li>• 強烈的依賴關係</li>
+                                            <li>• 明確的角色分工</li>
+                                            <li>• 深層的心理滿足</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-display text-text-primary mb-3">心理效果</h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 主導者：獲得完全控制感</li>
+                                            <li>• 服從者：體驗被完全擁有</li>
+                                            <li>• 雙方：深層的安全感</li>
+                                            <li>• 關係：極強的親密感</li>
+                                            <li>• 滿足：心理需求完全匹配</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 組合2：溫柔主導 + 溫柔服從 -->
+                            <div class="bg-gradient-to-r from-blue-500/10 to-purple-500/10 p-6 rounded-xl border border-blue-500/20">
+                                <h3 class="text-xl font-display text-text-primary mb-4">
+                                    <i class="fas fa-heart text-blue-500 mr-2"></i>
+                                    溫柔主導型 (M:7, S:2) × 溫柔服從型 (M:2, S:7)
+                                </h3>
+                                <div class="grid grid-1 md:grid-2 gap-6">
+                                    <div>
+                                        <h4 class="text-lg font-display text-text-primary mb-3">互動特點</h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 溫和的權力動態</li>
+                                            <li>• 關愛式的控制</li>
+                                            <li>• 相互的照顧與依賴</li>
+                                            <li>• 情感豐富的互動</li>
+                                            <li>• 平衡的關係模式</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-display text-text-primary mb-3">心理效果</h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 主導者：在照顧中獲得滿足</li>
+                                            <li>• 服從者：在被保護中感到安全</li>
+                                            <li>• 雙方：深層的情感連結</li>
+                                            <li>• 關係：溫暖而穩定的親密</li>
+                                            <li>• 滿足：情感需求得到回應</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 組合3：平衡型 + 平衡型 -->
+                            <div class="bg-gradient-to-r from-green-500/10 to-emerald-500/10 p-6 rounded-xl border border-green-500/20">
+                                <h3 class="text-xl font-display text-text-primary mb-4">
+                                    <i class="fas fa-balance-scale text-green-500 mr-2"></i>
+                                    平衡型 (M:5, S:5) × 平衡型 (M:5, S:5)
+                                </h3>
+                                <div class="grid grid-1 md:grid-2 gap-6">
+                                    <div>
+                                        <h4 class="text-lg font-display text-text-primary mb-3">互動特點</h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 靈活的角色切換</li>
+                                            <li>• 平等的權力分享</li>
+                                            <li>• 相互的支持與配合</li>
+                                            <li>• 協商式的決策</li>
+                                            <li>• 動態的關係模式</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-display text-text-primary mb-3">心理效果</h4>
+                                        <ul class="space-y-2 text-text-muted text-sm">
+                                            <li>• 雙方：都能體驗主導和服從</li>
+                                            <li>• 關係：靈活而富有變化</li>
+                                            <li>• 滿足：多樣化的心理需求</li>
+                                            <li>• 成長：相互學習和發展</li>
+                                            <li>• 平衡：權力動態的和諧</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 實用指南 -->
+                    <div class="mb-12">
+                        <h2 class="text-3xl font-display text-text-primary mb-6">M/S屬性實用指南</h2>
+                        <p class="text-text-muted mb-6">
+                            了解M/S屬性系統後，如何實際應用於角色扮演中？以下是實用的指導原則：
+                        </p>
+
+                        <div class="space-y-6">
+                            <div class="bg-primary-500/10 p-6 rounded-xl border-l-4 border-primary-500">
+                                <h3 class="text-xl font-display text-text-primary mb-4">
+                                    <i class="fas fa-search text-primary-500 mr-2"></i>
+                                    1. 角色屬性評估
+                                </h3>
+                                <p class="text-text-muted mb-4">
+                                    在開始角色扮演前，先評估自己和伴侶的M/S屬性傾向，了解各自的心理需求。
+                                </p>
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-3">評估方法</h4>
+                                    <ul class="space-y-2 text-text-muted text-sm">
+                                        <li>• 觀察日常生活中的決策模式</li>
+                                        <li>• 分析在壓力下的行為反應</li>
+                                        <li>• 了解對權威和控制的需求</li>
+                                        <li>• 評估對依賴和獨立的偏好</li>
+                                        <li>• 考慮情感表達和接收方式</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="bg-secondary-500/10 p-6 rounded-xl border-l-4 border-secondary-500">
+                                <h3 class="text-xl font-display text-text-primary mb-4">
+                                    <i class="fas fa-puzzle-piece text-secondary-500 mr-2"></i>
+                                    2. 角色匹配策略
+                                </h3>
+                                <p class="text-text-muted mb-4">
+                                    根據M/S屬性選擇合適的角色類型，創造互補或和諧的互動模式。
+                                </p>
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-3">匹配原則</h4>
+                                    <ul class="space-y-2 text-text-muted text-sm">
+                                        <li>• 互補型：高M配高S，創造強烈對比</li>
+                                        <li>• 和諧型：相似屬性，創造平衡互動</li>
+                                        <li>• 靈活型：平衡屬性，允許角色切換</li>
+                                        <li>• 探索型：嘗試不同組合，發現新可能</li>
+                                        <li>• 成長型：逐步調整屬性，促進發展</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="bg-accent-500/10 p-6 rounded-xl border-l-4 border-accent-500">
+                                <h3 class="text-xl font-display text-text-primary mb-4">
+                                    <i class="fas fa-cogs text-accent-500 mr-2"></i>
+                                    3. 互動內容設計
+                                </h3>
+                                <p class="text-text-muted mb-4">
+                                    根據角色的M/S屬性設計相應的互動內容，確保符合心理需求。
+                                </p>
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-3">設計要點</h4>
+                                    <ul class="space-y-2 text-text-muted text-sm">
+                                        <li>• 高M角色：提供控制機會和決策權</li>
+                                        <li>• 高S角色：創造被保護和依賴的情境</li>
+                                        <li>• 平衡角色：設計角色切換的場景</li>
+                                        <li>• 語言風格：匹配角色的權威程度</li>
+                                        <li>• 行為模式：符合角色的心理特徵</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 結論 -->
+                    <div class="bg-gradient-to-r from-primary-500/10 to-secondary-500/10 p-8 rounded-xl mb-12 border-l-4 border-primary-500">
+                        <h2 class="text-3xl font-display text-text-primary mb-6 text-center">結論</h2>
+                        <p class="text-text-muted mb-6">
+                            M/S屬性系統為角色扮演提供了科學的心理學基礎。通過理解不同角色的主導和服從屬性，我們可以創造更符合心理需求的角色互動，提升角色扮演的深度和滿足感。
+                        </p>
+                        <p class="text-text-muted mb-6">
+                            每個角色都有其獨特的M/S屬性組合，這些屬性決定了角色的心理狀態、行為模式和互動內容。通過科學的分析和應用，我們可以創造更豐富、更滿足的角色扮演體驗。
+                        </p>
+                    </div>
+
+                    <div class="bg-gradient-primary p-6 rounded-xl text-center">
+                        <h3 class="text-2xl font-display text-background-primary mb-4">探索更多角色心理學</h3>
+                        <p class="text-background-primary mb-6">
+                            現在你已經了解了M/S屬性系統，準備好探索更多角色扮演的心理學原理嗎？
+                        </p>
+                        <a href="article17.html" class="btn btn-secondary">
+                            <i class="fas fa-arrow-right mr-2"></i>
+                            探索角色扮演技巧
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Related Articles -->
+    <section class="py-20 bg-background-primary">
+        <div class="container">
+            <h3 class="text-2xl font-display text-text-primary mb-8 text-center">延伸閱讀</h3>
+            <div class="grid grid-2 gap-8">
+                <a href="article17.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">角色扮演心理學</h4>
+                    <p class="text-text-muted">變態教學指南</p>
+                </a>
+                <a href="article10.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">從性羞恥到接受的心理歷程</h4>
+                    <p class="text-text-muted">五階段轉化研究</p>
+                </a>
+                <a href="article4.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">羞恥感的雙重性</h4>
+                    <p class="text-text-muted">社會束縛如何轉化為你的生理愉悅</p>
+                </a>
+                <a href="article5.html" class="card hover-lift">
+                    <h4 class="text-xl font-display text-text-primary mb-3">被動接受的療癒力量</h4>
+                    <p class="text-text-muted">心理學視角下的開放互動</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-background-primary border-t border-primary-500/20 py-12">
+        <div class="container">
+            <div class="text-center">
+                <h3 class="text-2xl font-display text-text-primary mb-4">身體與心靈的自由邊界</h3>
+                <p class="text-text-muted mb-6">探索人類互動的科學與美學</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="index.html" class="text-text-muted hover:text-text-accent transition-colors">回到首頁</a>
+                    <a href="article17.html" class="text-text-muted hover:text-text-accent transition-colors">上一篇</a>
+                    <a href="article19.html" class="text-text-muted hover:text-text-accent transition-colors">下一篇</a>
+                </div>
+                <p class="text-text-muted">© 2024 身體與心靈的自由邊界. 探索人類互動的科學與美學.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+

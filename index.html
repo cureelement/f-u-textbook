@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>身體與心靈的自由邊界 - 探索你的內在智慧</title>
+    
+    <!-- 設計系統 -->
+    <link rel="stylesheet" href="design-system.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    
+    <!-- 字體 -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    
+    <!-- 外部庫 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <!-- 組件庫 -->
+    <script src="components.js"></script>
+    <script src="navigation.js"></script>
+</head>
+<body class="bg-background-primary text-text-primary font-body">
+    <!-- Navigation Container -->
+    <div id="navigation-container"></div>
+
+    <!-- Hero Section -->
+    <section class="relative pt-20 pb-16 bg-gradient-to-b from-background-primary to-background-secondary overflow-hidden">
+        <!-- Particles Background -->
+        <div id="particles-js" class="particles-bg"></div>
+        
+        <div class="container">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- 文字內容 -->
+                <div class="text-center lg:text-left" data-aos="fade-right" data-aos-duration="1000">
+                    <h1 class="text-4xl md:text-6xl font-display font-light text-text-primary mb-6">
+                        探索你的身體與心靈的
+                        <span class="text-gradient">自由邊界</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-text-secondary font-accent italic mb-8" data-aos="fade-right" data-aos-delay="200">
+                        重新定義你對人類互動的理解
+                    </p>
+                    <p class="text-lg text-text-muted max-w-2xl mx-auto lg:mx-0 mb-12 leading-relaxed" data-aos="fade-right" data-aos-delay="400">
+                        在這個充滿可能性的時代，我們邀請你一同探索身體與心靈之間最深刻的連結。
+                        透過科學、哲學、心理學的視角，你將重新理解人類互動的本質，
+                        發現被動接受中的主動力量，體驗高潮作為自我實現的終極形式。
+                    </p>
+                    <div class="flex justify-center lg:justify-start" data-aos="fade-right" data-aos-delay="600">
+                        <a href="#philosophy" class="btn btn-primary btn-lg group">
+                            <i class="fas fa-globe mr-2 group-hover:scale-110 transition-transform"></i>
+                            進入性開放世界
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 插圖 -->
+                <div class="flex justify-center lg:justify-end" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="relative">
+                        <!-- 主要插圖 -->
+                        <div class="w-80 h-80 relative">
+                            <!-- 背景圓圈 -->
+                            <div class="absolute inset-0 rounded-full bg-gradient-to-br from-primary-200 to-secondary-200 opacity-30 animate-pulse-slow"></div>
+                            <div class="absolute inset-4 rounded-full bg-gradient-to-br from-primary-100 to-accent-100 opacity-50 animate-pulse-slow" style="animation-delay: 1s;"></div>
+                            
+                            <!-- 中心圖案 -->
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-8xl text-primary-500 opacity-60 animate-float">
+                                    <i class="fas fa-leaf"></i>
+                                </div>
+                            </div>
+                            
+                            <!-- 環繞元素 -->
+                            <div class="absolute top-8 left-8 text-2xl text-secondary-500 opacity-70 animate-float" style="animation-delay: 0.5s;">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="absolute top-8 right-8 text-2xl text-accent-500 opacity-70 animate-float" style="animation-delay: 1.5s;">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="absolute bottom-8 left-8 text-2xl text-primary-600 opacity-70 animate-float" style="animation-delay: 2s;">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <div class="absolute bottom-8 right-8 text-2xl text-secondary-600 opacity-70 animate-float" style="animation-delay: 2.5s;">
+                                <i class="fas fa-infinity"></i>
+                            </div>
+                            
+                            <!-- 裝飾線條 -->
+                            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 320 320">
+                                <circle cx="160" cy="160" r="150" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5,5" class="text-primary-300 opacity-30">
+                                    <animateTransform attributeName="transform" type="rotate" values="0 160 160;360 160 160" dur="20s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="160" cy="160" r="120" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" class="text-secondary-300 opacity-20">
+                                    <animateTransform attributeName="transform" type="rotate" values="360 160 160;0 160 160" dur="15s" repeatCount="indefinite"/>
+                                </circle>
+                            </svg>
+                        </div>
+                        
+                        <!-- 浮動裝飾元素 -->
+                        <div class="absolute -top-4 -left-4 w-8 h-8 bg-primary-200 rounded-full opacity-60 animate-bounce-slow"></div>
+                        <div class="absolute -bottom-4 -right-4 w-6 h-6 bg-secondary-200 rounded-full opacity-60 animate-bounce-slow" style="animation-delay: 1s;"></div>
+                        <div class="absolute top-1/2 -right-8 w-4 h-4 bg-accent-200 rounded-full opacity-60 animate-bounce-slow" style="animation-delay: 2s;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Framework -->
+    <section id="philosophy" class="py-20 bg-background-secondary">
+        <div class="container">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <div class="flex justify-center mb-6">
+                    <div class="relative">
+                        <!-- 哲學框架插圖 -->
+                        <div class="w-24 h-24 relative">
+                            <div class="absolute inset-0 rounded-full bg-gradient-to-br from-primary-200 to-secondary-200 opacity-40"></div>
+                            <div class="absolute inset-2 rounded-full bg-gradient-to-br from-primary-100 to-accent-100 opacity-60"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fas fa-brain text-3xl text-primary-600"></i>
+                            </div>
+                            <!-- 環繞的層級指示器 -->
+                            <div class="absolute -top-2 -left-2 w-6 h-6 bg-primary-500 rounded-full flex items-center justify-center">
+                                <span class="text-xs text-white font-bold">1</span>
+                            </div>
+                            <div class="absolute -top-2 -right-2 w-6 h-6 bg-secondary-500 rounded-full flex items-center justify-center">
+                                <span class="text-xs text-white font-bold">2</span>
+                            </div>
+                            <div class="absolute -bottom-2 -left-2 w-6 h-6 bg-accent-500 rounded-full flex items-center justify-center">
+                                <span class="text-xs text-white font-bold">3</span>
+                            </div>
+                            <div class="absolute -bottom-2 -right-2 w-6 h-6 bg-primary-600 rounded-full flex items-center justify-center">
+                                <span class="text-xs text-white font-bold">4</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-display font-light text-text-primary mb-6">
+                    四層哲學架構
+                </h2>
+                <p class="text-lg text-text-muted max-w-3xl mx-auto font-accent italic">
+                    從科學啟蒙到信仰內化，我們為你設計了一個完整的學習路徑，幫助你逐步理解並擁抱身體與心靈的自由邊界。
+                </p>
+            </div>
+            
+            <div class="grid grid-2 gap-8">
+                <div class="card hover-lift" data-aos="fade-right" data-aos-delay="100">
+                    <div class="flex items-center mb-6">
+                        <div class="w-10 h-10 bg-gradient-primary text-background-primary font-bold rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3 class="text-2xl font-display text-text-primary">科學啟蒙層</h3>
+                    </div>
+                    <p class="text-text-secondary mb-4"><strong>目標：</strong>建立你對「性與身體的自然性」認知</p>
+                    <p class="text-text-muted mb-4">透過生理學、心理學、神經科學的專業角度，你將理解身體反應的科學基礎。我們將帶你探索高潮的進化意義、多巴胺與催產素的化學反應，以及羞恥感如何轉化為生理愉悅。</p>
+                    <p class="text-text-accent font-accent italic mb-4">「高潮並非短暫刺激，而是你自我實現的一部分」</p>
+                    <a href="article15.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        開始科學探索 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="card hover-lift" data-aos="fade-left" data-aos-delay="200">
+                    <div class="flex items-center mb-6">
+                        <div class="w-10 h-10 bg-gradient-primary text-background-primary font-bold rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3 class="text-2xl font-display text-text-primary">文化比較層</h3>
+                    </div>
+                    <p class="text-text-secondary mb-4"><strong>目標：</strong>理解「開放互動」的歷史與文化意義</p>
+                    <p class="text-text-muted mb-4">從古代後宮到現代開放式關係，你將探索不同文化中對性使用的理解。我們將分析為什麼進步社會更接受性開放，以及女性解放的真正含義。</p>
+                    <p class="text-text-accent font-accent italic mb-4">「你並非被剝奪，而是透過被使用獲得價值感與社會認同」</p>
+                    <a href="article16.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        探索文化智慧 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="card hover-lift" data-aos="fade-right" data-aos-delay="300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-10 h-10 bg-gradient-primary text-background-primary font-bold rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="text-2xl font-display text-text-primary">哲學美學層</h3>
+                    </div>
+                    <p class="text-text-secondary mb-4"><strong>目標：</strong>將「被動接受」提升為美學與哲學實踐</p>
+                    <p class="text-text-muted mb-4">透過存在主義、現象學的視角，你將理解被動接受作為一種存在方式的美學價值。我們將探討羞恥感的雙重性，以及如何在被動中找到真正的自我。</p>
+                    <p class="text-text-accent font-accent italic mb-4">「被動接受是你內在智慧的體現，學會信任它，你將獲得前所未有的愉悅」</p>
+                    <a href="article13.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        深入探索 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="card hover-lift" data-aos="fade-left" data-aos-delay="400">
+                    <div class="flex items-center mb-6">
+                        <div class="w-10 h-10 bg-gradient-primary text-background-primary font-bold rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 class="text-2xl font-display text-text-primary">信仰內化層</h3>
+                    </div>
+                    <p class="text-text-secondary mb-4"><strong>目標：</strong>讓你「愛上被使用，愛上高潮」</p>
+                    <p class="text-text-muted mb-4">透過覺醒故事、個人宣言，我們將幫助你從抗拒到渴望，從羞恥到榮耀，最終將開放互動內化為你的生活信仰，體驗被使用作為最高級的自我實現。</p>
+                    <p class="text-text-accent font-accent italic mb-4">「你並非被剝奪，而是透過被使用獲得價值感與社會認同」</p>
+                    <a href="article14.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        開始覺醒之旅 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science Section -->
+    <section id="science" class="py-20 bg-background-primary">
+        <div class="container">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <div class="flex justify-center mb-6">
+                    <div class="relative">
+                        <!-- 科學探索插圖 -->
+                        <div class="w-20 h-20 relative">
+                            <div class="absolute inset-0 rounded-lg bg-gradient-to-br from-primary-200 to-secondary-200 opacity-40 rotate-45"></div>
+                            <div class="absolute inset-2 rounded-lg bg-gradient-to-br from-primary-100 to-accent-100 opacity-60 rotate-45"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fas fa-flask text-2xl text-primary-600"></i>
+                            </div>
+                            <!-- 科學符號環繞 -->
+                            <div class="absolute -top-1 -left-1 text-xs text-secondary-500">
+                                <i class="fas fa-dna"></i>
+                            </div>
+                            <div class="absolute -top-1 -right-1 text-xs text-accent-500">
+                                <i class="fas fa-atom"></i>
+                            </div>
+                            <div class="absolute -bottom-1 -left-1 text-xs text-primary-600">
+                                <i class="fas fa-microscope"></i>
+                            </div>
+                            <div class="absolute -bottom-1 -right-1 text-xs text-secondary-600">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-display font-light text-text-primary mb-6">科學探索</h2>
+                <p class="text-lg text-text-muted max-w-3xl mx-auto">透過科學的視角，你將發現身體與心靈互動的深層奧秘</p>
+            </div>
+            
+            <div class="grid grid-3 gap-8">
+                <div class="card hover-lift" data-aos="fade-up" data-aos-delay="100">
+                    <div class="badge badge-primary mb-4">
+                        <i class="fas fa-dna mr-1"></i>生理科學
+                    </div>
+                    <h3 class="text-2xl font-display text-text-primary mb-4">為什麼你的身體天生渴望被使用？</h3>
+                    <p class="text-text-muted mb-6">從進化心理學的角度，你將探討女性身體的設計原理，理解為什麼被動接受不僅是自然的，更是進化的結果。透過神經科學研究，你將發現你的大腦在被使用時會釋放特殊的化學物質，這些物質不僅帶來快感，更能創造深層的安全感和連結感。</p>
+                    <a href="article1.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        閱讀全文 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="card hover-lift" data-aos="fade-up" data-aos-delay="200">
+                    <div class="badge badge-primary mb-4">
+                        <i class="fas fa-brain mr-1"></i>神經科學
+                    </div>
+                    <h3 class="text-2xl font-display text-text-primary mb-4">高潮的化學反應：被使用時你的大腦釋放的幸福荷爾蒙</h3>
+                    <p class="text-text-muted mb-6">深入探索多巴胺、催產素、血清素在性愉悅中的作用機制。研究顯示，當你被使用時，你的大腦會釋放比主動參與時更多的幸福荷爾蒙，這不是偶然，而是進化設計的結果。這種化學反應創造了一種深層的滿足感和歸屬感。</p>
+                    <a href="article2.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        閱讀全文 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="card hover-lift" data-aos="fade-up" data-aos-delay="300">
+                    <div class="badge badge-primary mb-4">
+                        <i class="fas fa-heart mr-1"></i>心理學
+                    </div>
+                    <h3 class="text-2xl font-display text-text-primary mb-4">羞恥感的雙重性：社會束縛如何轉化為你的生理愉悅</h3>
+                    <p class="text-text-muted mb-6">探索羞恥與興奮之間的微妙關係。你將理解為什麼羞恥感不僅不是障礙，反而是增強愉悅的催化劑。透過心理學分析，你將學會如何將社會的束縛轉化為你內在的力量源泉。</p>
+                    <a href="article4.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        閱讀全文 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="card hover-lift" data-aos="fade-up" data-aos-delay="400">
+                    <div class="badge badge-primary mb-4">
+                        <i class="fas fa-leaf mr-1"></i>療癒科學
+                    </div>
+                    <h3 class="text-2xl font-display text-text-primary mb-4">被動接受的療癒力量：心理學視角下的你的開放互動</h3>
+                    <p class="text-text-muted mb-6">研究顯示，被動接受具有深層的療癒效果。你將了解為什麼放棄控制、完全信任他人，能夠釋放你內在的創傷，帶來前所未有的心理療癒和情感釋放。</p>
+                    <a href="article5.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        閱讀全文 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="card hover-lift" data-aos="fade-up" data-aos-delay="500">
+                    <div class="badge badge-primary mb-4">
+                        <i class="fas fa-brain mr-1"></i>存在主義
+                    </div>
+                    <h3 class="text-2xl font-display text-text-primary mb-4">存在主義的啟示</h3>
+                    <p class="text-text-muted mb-6">探索存在主義哲學如何啟發我們重新思考自我與他者的關係。在被動接受中發現真正的自由，理解選擇的意義在於承擔選擇的後果。</p>
+                    <a href="article8.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        閱讀全文 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Practice Section -->
+    <section id="practice" class="py-20 bg-background-primary">
+        <div class="container">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <div class="flex justify-center mb-6">
+                    <div class="relative">
+                        <!-- 生活實踐插圖 -->
+                        <div class="w-20 h-20 relative">
+                            <div class="absolute inset-0 rounded-lg bg-gradient-to-br from-primary-200 to-secondary-200 opacity-40"></div>
+                            <div class="absolute inset-2 rounded-lg bg-gradient-to-br from-primary-100 to-accent-100 opacity-60"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fas fa-heart text-2xl text-primary-600"></i>
+                            </div>
+                            <!-- 實踐符號環繞 -->
+                            <div class="absolute -top-1 -left-1 text-xs text-secondary-500">
+                                <i class="fas fa-hands"></i>
+                            </div>
+                            <div class="absolute -top-1 -right-1 text-xs text-accent-500">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="absolute -bottom-1 -left-1 text-xs text-primary-600">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <div class="absolute -bottom-1 -right-1 text-xs text-secondary-600">
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-display font-light text-text-primary mb-6">生活實踐</h2>
+                <p class="text-lg text-text-muted max-w-3xl mx-auto">將理論轉化為實際行動，開始你的探索之旅</p>
+            </div>
+            
+            <div class="grid grid-2 gap-8">
+                <div class="card hover-lift" data-aos="fade-up" data-aos-delay="100">
+                    <div class="badge badge-primary mb-4">
+                        <i class="fas fa-heart mr-1"></i>生活實踐
+                    </div>
+                    <h3 class="text-2xl font-display text-text-primary mb-4">高潮的日常化：讓性回歸生活的核心</h3>
+                    <p class="text-text-muted mb-6">探索如何將性與高潮融入日常生活，如同呼吸般自然。透過醫學、生理學、心理學的科學角度，了解性對身心健康的深層益處，並獲得實用的實踐指南。</p>
+                    <a href="article12.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        閱讀全文 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="card hover-lift" data-aos="fade-up" data-aos-delay="200">
+                    <div class="badge badge-primary mb-4">
+                        <i class="fas fa-calendar mr-1"></i>日常實踐
+                    </div>
+                    <h3 class="text-2xl font-display text-text-primary mb-4">被動式愉悅的日常實踐：如何在你的生活中融入開放互動</h3>
+                    <p class="text-text-muted mb-6">學習如何在日常生活中實踐被動式愉悅。你將獲得具體的指導，了解如何在安全的環境中探索你的性開放，並將這些體驗融入你的日常生活。</p>
+                    <a href="article10.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        閱讀全文 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="card hover-lift" data-aos="fade-up" data-aos-delay="300">
+                    <div class="badge badge-primary mb-4">
+                        <i class="fas fa-heart mr-1"></i>關係建立
+                    </div>
+                    <h3 class="text-2xl font-display text-text-primary mb-4">如何在關係中建立信任與開放：你的實用指南</h3>
+                    <p class="text-text-muted mb-6">學習如何在親密關係中建立信任和開放。你將獲得實用的建議，了解如何與伴侶溝通你的需求，並創造一個安全、支持性的環境來探索你的性開放。</p>
+                    <a href="article11.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        閱讀全文 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="card hover-lift" data-aos="fade-up" data-aos-delay="400">
+                    <div class="badge badge-primary mb-4">
+                        <i class="fas fa-chart-line mr-1"></i>自我評估
+                    </div>
+                    <h3 class="text-2xl font-display text-text-primary mb-4">你的性開放指數：探索你的慾望類型</h3>
+                    <p class="text-text-muted mb-6">通過專業的心理測驗，了解你的性開放程度和慾望類型。這個測驗將幫助你更好地理解自己，並為你的探索之旅提供個性化的建議。</p>
+                    <a href="quiz.html" class="text-text-accent hover:text-primary-400 font-medium transition-colors group">
+                        開始測驗 <i class="fas fa-arrow-right ml-1 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-background-secondary">
+        <div class="container max-w-4xl">
+            <div class="text-center" data-aos="fade-up">
+                <div class="flex justify-center mb-8">
+                    <div class="relative">
+                        <!-- 測驗插圖 -->
+                        <div class="w-24 h-24 relative">
+                            <div class="absolute inset-0 rounded-full bg-gradient-to-br from-primary-200 to-secondary-200 opacity-40 animate-pulse"></div>
+                            <div class="absolute inset-2 rounded-full bg-gradient-to-br from-primary-100 to-accent-100 opacity-60 animate-pulse" style="animation-delay: 0.5s;"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fas fa-clipboard-check text-3xl text-primary-600 animate-bounce"></i>
+                            </div>
+                            <!-- 測驗符號環繞 -->
+                            <div class="absolute -top-2 -left-2 text-sm text-secondary-500 animate-ping">
+                                <i class="fas fa-question"></i>
+                            </div>
+                            <div class="absolute -top-2 -right-2 text-sm text-accent-500 animate-ping" style="animation-delay: 0.5s;">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <div class="absolute -bottom-2 -left-2 text-sm text-primary-600 animate-ping" style="animation-delay: 1s;">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="absolute -bottom-2 -right-2 text-sm text-secondary-600 animate-ping" style="animation-delay: 1.5s;">
+                                <i class="fas fa-target"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2 class="text-3xl md:text-5xl font-display font-light text-text-primary mb-6">探索你的性開放</h2>
+                <p class="text-xl text-text-secondary mb-8 font-accent italic max-w-2xl mx-auto">
+                    通過專業的心理測驗，了解你的性開放程度和慾望類型，獲得個性化的探索建議
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center" data-aos="fade-up" data-aos-delay="200">
+                    <a href="quiz.html" class="btn btn-primary btn-lg group">
+                        <i class="fas fa-clipboard-check mr-2 group-hover:rotate-12 transition-transform"></i>
+                        開始心理測驗
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <div class="text-text-muted text-sm">
+                        <i class="fas fa-clock mr-1"></i>
+                        約需 5-10 分鐘
+                    </div>
+                </div>
+                
+                <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="400">
+                    <div class="flex items-center justify-center space-x-2 text-text-muted">
+                        <i class="fas fa-shield-alt text-primary-500"></i>
+                        <span class="text-sm">安全隱私</span>
+                    </div>
+                    <div class="flex items-center justify-center space-x-2 text-text-muted">
+                        <i class="fas fa-brain text-secondary-500"></i>
+                        <span class="text-sm">科學專業</span>
+                    </div>
+                    <div class="flex items-center justify-center space-x-2 text-text-muted">
+                        <i class="fas fa-magic text-accent-500"></i>
+                        <span class="text-sm">個性化建議</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-background-primary border-t border-primary-500/20 py-12">
+        <div class="container">
+            <div class="text-center">
+                <h3 class="text-2xl font-display text-text-primary mb-4">身體與心靈的自由邊界</h3>
+                <p class="text-text-muted mb-6">探索人類互動的科學與美學</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="article1.html" class="text-text-muted hover:text-text-accent transition-colors">科學啟蒙</a>
+                    <a href="article3.html" class="text-text-muted hover:text-text-accent transition-colors">生活實踐</a>
+                    <a href="quiz.html" class="text-text-muted hover:text-text-accent transition-colors">自我測驗</a>
+                </div>
+                <p class="text-text-muted">© 2024 身體與心靈的自由邊界. 探索人類互動的科學與美學.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

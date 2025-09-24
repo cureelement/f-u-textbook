@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>情趣變態玩法 - 角色扮演與心理學教學</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="design-system.css" rel="stylesheet">
+    <script src="components.js"></script>
+    <script src="navigation.js"></script>
+</head>
+<body class="bg-background-primary text-text-primary font-body">
+    <!-- Navigation Container -->
+    <div id="navigation-container"></div>
+
+    <!-- Hero Section -->
+    <section class="relative pt-20 pb-24 bg-gradient-to-br from-background-primary via-background-secondary to-background-primary overflow-hidden">
+        <!-- 動態背景粒子效果 -->
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-20 left-10 w-2 h-2 bg-primary-400 rounded-full animate-ping" style="animation-delay: 0s;"></div>
+            <div class="absolute top-32 right-20 w-1 h-1 bg-secondary-400 rounded-full animate-ping" style="animation-delay: 1s;"></div>
+            <div class="absolute top-40 left-1/3 w-1.5 h-1.5 bg-accent-400 rounded-full animate-ping" style="animation-delay: 2s;"></div>
+            <div class="absolute top-60 right-1/3 w-1 h-1 bg-primary-300 rounded-full animate-ping" style="animation-delay: 3s;"></div>
+            <div class="absolute top-80 left-20 w-2 h-2 bg-secondary-300 rounded-full animate-ping" style="animation-delay: 4s;"></div>
+            <div class="absolute top-96 right-10 w-1.5 h-1.5 bg-accent-300 rounded-full animate-ping" style="animation-delay: 5s;"></div>
+        </div>
+
+        <!-- 流動的幾何形狀背景 -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute -top-20 -left-20 w-40 h-40 bg-gradient-to-br from-primary-200/30 to-transparent rounded-full blur-xl animate-float"></div>
+            <div class="absolute top-1/4 -right-20 w-32 h-32 bg-gradient-to-bl from-secondary-200/30 to-transparent rounded-full blur-xl animate-float" style="animation-delay: 2s;"></div>
+            <div class="absolute bottom-1/4 left-1/4 w-24 h-24 bg-gradient-to-tr from-accent-200/30 to-transparent rounded-full blur-xl animate-float" style="animation-delay: 4s;"></div>
+        </div>
+
+        <div class="container relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- 文字內容 -->
+                <div class="text-center lg:text-left" data-aos="fade-right" data-aos-duration="1000">
+                    <!-- 標籤 -->
+                    <div class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-primary-500/20 to-secondary-500/20 backdrop-blur-sm border border-primary-500/30 rounded-full mb-8" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-2 h-2 bg-primary-400 rounded-full animate-pulse mr-3"></div>
+                        <i class="fas fa-mask text-primary-500 mr-2"></i>
+                        <span class="text-text-primary font-medium">情趣變態玩法</span>
+                    </div>
+
+                    <!-- 主標題 -->
+                    <h1 class="text-5xl md:text-7xl font-display font-light text-text-primary mb-8 leading-tight" data-aos="fade-up" data-aos-delay="400">
+                        <span class="block">角色扮演</span>
+                        <span class="block text-text-accent">
+                            × 心理學
+                        </span>
+                    </h1>
+
+                    <!-- 副標題 -->
+                    <p class="text-2xl md:text-3xl text-text-secondary font-accent italic mb-10 leading-relaxed" data-aos="fade-up" data-aos-delay="600">
+                        變態教學指南
+                    </p>
+
+                    <!-- 描述文字 -->
+                    <p class="text-lg text-text-muted mb-10 max-w-lg mx-auto lg:mx-0 leading-relaxed" data-aos="fade-up" data-aos-delay="800">
+                        探索心理學原理在角色扮演中的應用，透過科學的方法創造更深層的性愉悅體驗。
+                    </p>
+
+                    <!-- 元信息 -->
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start items-center space-y-3 sm:space-y-0 sm:space-x-8 text-text-muted" data-aos="fade-up" data-aos-delay="1000">
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-primary-500/20 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-clock text-primary-500 text-sm"></i>
+                            </div>
+                            <span>閱讀時間：30分鐘</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-secondary-500/20 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-brain text-secondary-500 text-sm"></i>
+                            </div>
+                            <span>心理學層</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 文章插圖 -->
+                <div class="flex justify-center lg:justify-end" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="400">
+                    <div class="relative">
+                        <!-- 外層裝飾環 -->
+                        <div class="absolute inset-0 w-80 h-80 rounded-full border border-primary-300/20 animate-spin-slow"></div>
+                        <div class="absolute inset-4 w-72 h-72 rounded-full border border-secondary-300/20 animate-spin-slow" style="animation-direction: reverse; animation-duration: 15s;"></div>
+                        
+                        <!-- 主要插圖容器 -->
+                        <div class="w-80 h-80 relative">
+                            <!-- 多層背景圓圈 -->
+                            <div class="absolute inset-0 rounded-full bg-gradient-to-br from-primary-200/40 via-secondary-200/30 to-accent-200/40 animate-pulse-slow"></div>
+                            <div class="absolute inset-8 rounded-full bg-gradient-to-br from-primary-100/50 via-secondary-100/40 to-accent-100/50 animate-pulse-slow" style="animation-delay: 1s;"></div>
+                            <div class="absolute inset-16 rounded-full bg-gradient-to-br from-primary-50/60 via-secondary-50/50 to-accent-50/60 animate-pulse-slow" style="animation-delay: 2s;"></div>
+                            
+                            <!-- 中心面具圖案 -->
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="relative">
+                                    <div class="text-8xl text-primary-500 opacity-80 animate-float">
+                                        <i class="fas fa-mask"></i>
+                                    </div>
+                                    <!-- 面具光暈效果 -->
+                                    <div class="absolute inset-0 text-8xl text-primary-400 opacity-30 animate-pulse"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- 環繞的心理學元素 -->
+                            <div class="absolute top-8 left-8 text-2xl text-secondary-500 opacity-80 animate-float" style="animation-delay: 0.5s;">
+                                <div class="relative">
+                                    <i class="fas fa-brain"></i>
+                                    <div class="absolute -inset-2 bg-secondary-200/20 rounded-full blur-sm"></div>
+                                </div>
+                            </div>
+                            <div class="absolute top-8 right-8 text-2xl text-accent-500 opacity-80 animate-float" style="animation-delay: 1.5s;">
+                                <div class="relative">
+                                    <i class="fas fa-heart"></i>
+                                    <div class="absolute -inset-2 bg-accent-200/20 rounded-full blur-sm"></div>
+                                </div>
+                            </div>
+                            <div class="absolute bottom-8 left-8 text-2xl text-primary-600 opacity-80 animate-float" style="animation-delay: 2s;">
+                                <div class="relative">
+                                    <i class="fas fa-eye"></i>
+                                    <div class="absolute -inset-2 bg-primary-200/20 rounded-full blur-sm"></div>
+                                </div>
+                            </div>
+                            <div class="absolute bottom-8 right-8 text-2xl text-secondary-600 opacity-80 animate-float" style="animation-delay: 2.5s;">
+                                <div class="relative">
+                                    <i class="fas fa-magic"></i>
+                                    <div class="absolute -inset-2 bg-secondary-200/20 rounded-full blur-sm"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- 額外的裝飾元素 -->
+                            <div class="absolute top-1/2 left-4 text-lg text-accent-400 opacity-60 animate-float" style="animation-delay: 3s;">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="absolute top-1/2 right-4 text-lg text-primary-400 opacity-60 animate-float" style="animation-delay: 3.5s;">
+                                <i class="fas fa-sparkles"></i>
+                            </div>
+                            
+                            <!-- 動態裝飾線條 -->
+                            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 320 320">
+                                <circle cx="160" cy="160" r="150" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="8,4" class="text-primary-300 opacity-40">
+                                    <animateTransform attributeName="transform" type="rotate" values="0 160 160;360 160 160" dur="25s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="160" cy="160" r="120" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4,2" class="text-secondary-300 opacity-30">
+                                    <animateTransform attributeName="transform" type="rotate" values="360 160 160;0 160 160" dur="20s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="160" cy="160" r="90" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2,1" class="text-accent-300 opacity-20">
+                                    <animateTransform attributeName="transform" type="rotate" values="0 160 160;360 160 160" dur="15s" repeatCount="indefinite"/>
+                                </circle>
+                            </svg>
+                        </div>
+                        
+                        <!-- 外圍浮動裝飾元素 -->
+                        <div class="absolute -top-4 -left-4 w-6 h-6 bg-gradient-to-br from-primary-300 to-primary-500 rounded-full opacity-70 animate-bounce-slow shadow-lg"></div>
+                        <div class="absolute -bottom-4 -right-4 w-4 h-4 bg-gradient-to-br from-secondary-300 to-secondary-500 rounded-full opacity-70 animate-bounce-slow shadow-lg" style="animation-delay: 1s;"></div>
+                        <div class="absolute top-1/2 -right-6 w-3 h-3 bg-gradient-to-br from-accent-300 to-accent-500 rounded-full opacity-70 animate-bounce-slow shadow-lg" style="animation-delay: 2s;"></div>
+                        <div class="absolute top-1/4 -left-6 w-2 h-2 bg-gradient-to-br from-primary-400 to-primary-600 rounded-full opacity-60 animate-bounce-slow shadow-lg" style="animation-delay: 3s;"></div>
+                        <div class="absolute bottom-1/4 -left-6 w-2.5 h-2.5 bg-gradient-to-br from-secondary-400 to-secondary-600 rounded-full opacity-60 animate-bounce-slow shadow-lg" style="animation-delay: 4s;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部裝飾波浪 -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden">
+            <svg class="relative block w-full h-20" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" class="fill-background-secondary"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" class="fill-background-secondary"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" class="fill-background-secondary"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <article class="py-20 bg-background-secondary">
+        <div class="container max-w-4xl">
+            <div class="card" data-aos="fade-up">
+                <div class="prose prose-lg max-w-none">
+                    <p class="text-lg text-text-secondary mb-8 font-accent italic">
+                        探索心理學原理在角色扮演中的應用，透過科學的方法創造更深層的性愉悅體驗。從羞恥心理到服從心理，從期待效應到無助感，每一種心理機制都能被巧妙地運用在情趣遊戲中。
+                    </p>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">基礎心理學原理</h2>
+                    <p class="text-text-muted mb-6">
+                        了解這些心理學原理，能幫助你更好地設計角色扮演場景，創造更強烈的心理刺激和身體反應。
+                    </p>
+
+                    <div class="space-y-8 mb-12">
+                        <div class="bg-primary-500/10 p-6 rounded-xl border-l-4 border-primary-500 relative overflow-hidden">
+                            <!-- 背景裝飾 -->
+                            <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                                <i class="fas fa-brain text-primary-500 mr-2"></i>
+                                羞恥心理（Shame Fetish）
+                            </h3>
+                            <p class="text-text-secondary relative z-10 mb-4">
+                                <strong>心理原理：</strong>被看、被說、被點名，會觸發「社會評價焦慮」，轉換成性羞恥 → 反而放大高潮。
+                            </p>
+                            <div class="space-y-3 relative z-10">
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-2">
+                                        <i class="fas fa-user-tie text-primary-500 mr-2"></i>
+                                        嚴苛老師角色
+                                    </h4>
+                                    <p class="text-text-muted">
+                                        讓她張腿，檢查她的乳頭或小穴反應，邊舔邊逼她回答。用嚴厲的語氣進行「身體檢查」，讓她感受到被評判的羞恥感。
+                                    </p>
+                                </div>
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-2">
+                                        <i class="fas fa-user-md text-primary-500 mr-2"></i>
+                                        醫生角色
+                                    </h4>
+                                    <p class="text-text-muted">
+                                        用「臨床檢查」的語氣，冷靜解說她被舌頭吸吮時的分泌與反應。將性行為包裝成醫學檢查，增加專業感和羞恥感。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-primary-500/10 p-6 rounded-xl border-l-4 border-primary-500 relative overflow-hidden">
+                            <!-- 背景裝飾 -->
+                            <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                                <i class="fas fa-clock text-primary-500 mr-2"></i>
+                                期待心理（Anticipation Effect）
+                            </h3>
+                            <p class="text-text-secondary relative z-10 mb-4">
+                                <strong>心理原理：</strong>延遲滿足（Delayed Gratification）會讓大腦分泌更多多巴胺。
+                            </p>
+                            <div class="space-y-3 relative z-10">
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-2">
+                                        <i class="fas fa-military text-primary-500 mr-2"></i>
+                                        冷酷訓練官角色
+                                    </h4>
+                                    <p class="text-text-muted">
+                                        規定她必須忍耐，不准馬上高潮。用軍事化的語氣控制她的身體反應，讓她學會服從和等待。
+                                    </p>
+                                </div>
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-2">
+                                        <i class="fas fa-flask text-primary-500 mr-2"></i>
+                                        研究員角色
+                                    </h4>
+                                    <p class="text-text-muted">
+                                        邊舔邊記錄，假裝測試她能忍多久才會崩潰。用科學實驗的方式包裝性行為，增加期待感和緊張感。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-primary-500/10 p-6 rounded-xl border-l-4 border-primary-500 relative overflow-hidden">
+                            <!-- 背景裝飾 -->
+                            <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                                <i class="fas fa-lock text-primary-500 mr-2"></i>
+                                無助心理（Helplessness / Learned Submission）
+                            </h3>
+                            <p class="text-text-secondary relative z-10 mb-4">
+                                <strong>心理原理：</strong>身體被固定或嘴巴封住，會引發「習得性無助」，大腦更容易投降。
+                            </p>
+                            <div class="space-y-3 relative z-10">
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-2">
+                                        <i class="fas fa-handcuffs text-primary-500 mr-2"></i>
+                                        監禁者角色
+                                    </h4>
+                                    <p class="text-text-muted">
+                                        她的雙乳、雙腿都被你嘴唇與舌頭困住。用身體的力量和技巧創造被束縛的感覺，讓她感受到無助和依賴。
+                                    </p>
+                                </div>
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-2">
+                                        <i class="fas fa-paw text-primary-500 mr-2"></i>
+                                        馴獸師角色
+                                    </h4>
+                                    <p class="text-text-muted">
+                                        把她當動物調教，乳頭與小穴都是馴服工具。用馴化的方式對待她的身體，讓她感受到被控制和訓練。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-primary-500/10 p-6 rounded-xl border-l-4 border-primary-500 relative overflow-hidden">
+                            <!-- 背景裝飾 -->
+                            <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                                <i class="fas fa-user-check"></i>
+                            </div>
+                            <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                                <i class="fas fa-user-check text-primary-500 mr-2"></i>
+                                服從心理（Submission / Role Enactment）
+                            </h3>
+                            <p class="text-text-secondary relative z-10 mb-4">
+                                <strong>心理原理：</strong>女性在角色扮演中，扮演「學生、病人、奴隸」等弱勢角色時，更容易進入順從 + 被控制的狀態。
+                            </p>
+                            <div class="space-y-3 relative z-10">
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-2">
+                                        <i class="fas fa-graduation-cap text-primary-500 mr-2"></i>
+                                        博士/老師角色
+                                    </h4>
+                                    <p class="text-text-muted">
+                                        她必須邊被舔，邊學習「如何被玩弄」。用教育的名義進行性行為，讓她感受到學習和服從的雙重快感。
+                                    </p>
+                                </div>
+                                <div class="bg-secondary-700 p-4 rounded-lg">
+                                    <h4 class="text-lg font-display text-text-primary mb-2">
+                                        <i class="fas fa-crown text-primary-500 mr-2"></i>
+                                        主人角色
+                                    </h4>
+                                    <p class="text-text-muted">
+                                        她必須口頭承認「我是主人的小穴/乳頭」。用主人的身份要求她承認自己的歸屬，強化服從關係。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">進階心理學技巧</h2>
+                    <p class="text-text-muted mb-6">
+                        這些進階技巧結合了多種心理學原理，能創造更複雜和強烈的心理刺激。
+                    </p>
+
+                    <div class="grid grid-2 gap-6 mb-8">
+                        <div class="card card-compact">
+                            <h4 class="text-lg font-display text-text-primary mb-3">
+                                <i class="fas fa-gavel text-primary-500 mr-2"></i>
+                                權威支配
+                            </h4>
+                            <p class="text-text-muted">
+                                米爾格倫實驗證明，人類面對權威指令時，會自動降低反抗。用教授、軍官、審問官等角色創造權威感。
+                            </p>
+                        </div>
+                        <div class="card card-compact">
+                            <h4 class="text-lg font-display text-text-primary mb-3">
+                                <i class="fas fa-heart text-primary-500 mr-2"></i>
+                                依附退行
+                            </h4>
+                            <p class="text-text-muted">
+                                人在被呵護或依賴角色中，會產生退行（像孩子一樣無力）。用母親、護士、保姆等角色創造依賴感。
+                            </p>
+                        </div>
+                        <div class="card card-compact">
+                            <h4 class="text-lg font-display text-text-primary mb-3">
+                                <i class="fas fa-search text-primary-500 mr-2"></i>
+                                審問羞恥
+                            </h4>
+                            <p class="text-text-muted">
+                                被質詢與揭露，會喚起羞恥感與「被抓包」的快感。用警察、檢察官、拷問官等角色創造審問感。
+                            </p>
+                        </div>
+                        <div class="card card-compact">
+                            <h4 class="text-lg font-display text-text-primary mb-3">
+                                <i class="fas fa-magic text-primary-500 mr-2"></i>
+                                儀式洗腦
+                            </h4>
+                            <p class="text-text-muted">
+                                巴夫洛夫條件反射，透過固定儀式讓她把刺激＝高潮。用祭司、宗教裁判官、教官等角色創造儀式感。
+                            </p>
+                        </div>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">角色扮演清單</h2>
+                    <p class="text-text-muted mb-6">
+                        以下是各種角色扮演的分類清單，可以根據不同的心理需求選擇適合的角色。
+                    </p>
+
+                    <div class="space-y-6 mb-8">
+                        <div class="bg-secondary-700 p-6 rounded-xl">
+                            <h4 class="text-lg font-display text-text-primary mb-4">
+                                <i class="fas fa-home text-primary-500 mr-2"></i>
+                                家庭/親屬角色
+                            </h4>
+                            <div class="grid grid-2 gap-3">
+                                <div class="text-text-muted">• 母親 / 繼母</div>
+                                <div class="text-text-muted">• 姊姊 / 妹妹</div>
+                                <div class="text-text-muted">• 表姊 / 表妹 / 堂姊妹</div>
+                                <div class="text-text-muted">• 阿姨 / 舅媽 / 嬸嬸</div>
+                                <div class="text-text-muted">• 女兒 / 繼女</div>
+                                <div class="text-text-muted">• 親戚同輩</div>
+                            </div>
+                        </div>
+
+                        <div class="bg-secondary-700 p-6 rounded-xl">
+                            <h4 class="text-lg font-display text-text-primary mb-4">
+                                <i class="fas fa-graduation-cap text-primary-500 mr-2"></i>
+                                校園/教育角色
+                            </h4>
+                            <div class="grid grid-2 gap-3">
+                                <div class="text-text-muted">• 老師 / 教授</div>
+                                <div class="text-text-muted">• 學生（學姐 / 學妹 / 同學）</div>
+                                <div class="text-text-muted">• 輔導員 / 教務人員</div>
+                                <div class="text-text-muted">• 圖書館員</div>
+                            </div>
+                        </div>
+
+                        <div class="bg-secondary-700 p-6 rounded-xl">
+                            <h4 class="text-lg font-display text-text-primary mb-4">
+                                <i class="fas fa-user-md text-primary-500 mr-2"></i>
+                                醫療/照護角色
+                            </h4>
+                            <div class="grid grid-2 gap-3">
+                                <div class="text-text-muted">• 醫生</div>
+                                <div class="text-text-muted">• 護士</div>
+                                <div class="text-text-muted">• 心理師</div>
+                                <div class="text-text-muted">• 照護員 / 保姆</div>
+                            </div>
+                        </div>
+
+                        <div class="bg-secondary-700 p-6 rounded-xl">
+                            <h4 class="text-lg font-display text-text-primary mb-4">
+                                <i class="fas fa-briefcase text-primary-500 mr-2"></i>
+                                職場/專業人士角色
+                            </h4>
+                            <div class="grid grid-2 gap-3">
+                                <div class="text-text-muted">• 秘書 / 助理</div>
+                                <div class="text-text-muted">• 上司 / 經理 / 老闆</div>
+                                <div class="text-text-muted">• 工程師</div>
+                                <div class="text-text-muted">• 設計師 / 藝術家</div>
+                                <div class="text-text-muted">• 科學家 / 研究員</div>
+                                <div class="text-text-muted">• 律師 / 會計師</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="text-3xl font-display text-text-primary mb-6">實用技巧指南</h2>
+                    <p class="text-text-muted mb-6">
+                        以下是一些實用的技巧指南，幫助你更好地運用心理學原理進行角色扮演。
+                    </p>
+
+                    <div class="space-y-6 mb-8">
+                        <div class="bg-primary-500/10 p-6 rounded-xl border-l-4 border-primary-500 relative overflow-hidden">
+                            <!-- 背景裝飾 -->
+                            <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                                <i class="fas fa-lightbulb text-primary-500 mr-2"></i>
+                                角色扮演準備
+                            </h3>
+                            <div class="space-y-3 relative z-10">
+                                <p class="text-text-secondary">
+                                    <strong>1. 設定角色背景：</strong>為角色創造詳細的背景故事，包括職業、性格、關係等。
+                                </p>
+                                <p class="text-text-secondary">
+                                    <strong>2. 準備道具：</strong>根據角色準備相應的服裝、道具，增加真實感。
+                                </p>
+                                <p class="text-text-secondary">
+                                    <strong>3. 溝通界限：</strong>在開始前明確雙方的界限和喜好，確保安全。
+                                </p>
+                                <p class="text-text-secondary">
+                                    <strong>4. 漸進式進入：</strong>從簡單的角色開始，逐漸增加複雜度。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-primary-500/10 p-6 rounded-xl border-l-4 border-primary-500 relative overflow-hidden">
+                            <!-- 背景裝飾 -->
+                            <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                                <i class="fas fa-comments text-primary-500 mr-2"></i>
+                                語言技巧
+                            </h3>
+                            <div class="space-y-3 relative z-10">
+                                <p class="text-text-secondary">
+                                    <strong>1. 角色語言：</strong>使用符合角色的專業術語和說話方式。
+                                </p>
+                                <p class="text-text-secondary">
+                                    <strong>2. 心理暗示：</strong>用語言創造心理暗示，強化角色關係。
+                                </p>
+                                <p class="text-text-secondary">
+                                    <strong>3. 情感調節：</strong>根據場景需要調整語調和情感表達。
+                                </p>
+                                <p class="text-text-secondary">
+                                    <strong>4. 互動對話：</strong>鼓勵對方參與對話，增加互動性。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-primary-500/10 p-6 rounded-xl border-l-4 border-primary-500 relative overflow-hidden">
+                            <!-- 背景裝飾 -->
+                            <div class="absolute top-4 right-4 text-4xl text-primary-200 opacity-30">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3 class="text-xl font-display text-text-primary mb-4 relative z-10">
+                                <i class="fas fa-heart text-primary-500 mr-2"></i>
+                                身體技巧
+                            </h3>
+                            <div class="space-y-3 relative z-10">
+                                <p class="text-text-secondary">
+                                    <strong>1. 姿勢控制：</strong>用身體姿勢強化角色關係和權力結構。
+                                </p>
+                                <p class="text-text-secondary">
+                                    <strong>2. 觸碰方式：</strong>根據角色調整觸碰的方式和強度。
+                                </p>
+                                <p class="text-text-secondary">
+                                    <strong>3. 眼神交流：</strong>用眼神傳達角色的情感和意圖。
+                                </p>
+                                <p class="text-text-secondary">
+                                    <strong>4. 呼吸控制：</strong>控制呼吸節奏，影響對方的心理狀態。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-primary-500/20 to-secondary-500/20 p-8 rounded-xl text-center">
+                        <h3 class="text-2xl font-display text-text-primary mb-4">
+                            <i class="fas fa-quote-left text-primary-500 mr-2"></i>
+                            心理學與性愉悅的完美結合
+                        </h3>
+                        <p class="text-lg text-text-secondary font-accent italic mb-4">
+                            「真正的變態不是暴力，而是對心理機制的深度理解和巧妙運用。透過科學的方法，我們可以創造更深層、更持久的性愉悅體驗。」
+                        </p>
+                        <p class="text-text-muted">
+                            記住，所有的角色扮演都應該建立在相互尊重和同意的基礎上。心理學技巧是為了增強愉悅感，而不是為了傷害或控制對方。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Footer -->
+    <footer class="bg-background-primary border-t border-border-primary py-12">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <p class="text-text-muted mb-4">© 2024 F-U Textbook. All rights reserved.</p>
+                <div class="flex justify-center space-x-6">
+                    <a href="index.html" class="text-text-muted hover:text-primary-500 transition-colors">首頁</a>
+                    <a href="article12.html" class="text-text-muted hover:text-primary-500 transition-colors">生活實踐</a>
+                    <a href="article13.html" class="text-text-muted hover:text-primary-500 transition-colors">哲學美學層</a>
+                    <a href="article14.html" class="text-text-muted hover:text-primary-500 transition-colors">信仰內化層</a>
+                    <a href="article15.html" class="text-text-muted hover:text-primary-500 transition-colors">科學啟蒙層</a>
+                    <a href="article16.html" class="text-text-muted hover:text-primary-500 transition-colors">文化比較層</a>
+                    <a href="article17.html" class="text-primary-500 font-medium">情趣變態玩法</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: true
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>導航調試測試</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="design-system.css" rel="stylesheet">
+    <script src="debug-navigation.js"></script>
+</head>
+<body class="bg-background-primary text-text-primary font-body">
+    <!-- Navigation Container -->
+    <div id="navigation-container"></div>
+
+    <!-- Test Content -->
+    <div class="container mx-auto px-6 py-20">
+        <h1 class="text-4xl font-display text-text-primary mb-8">導航調試測試頁面</h1>
+        <div class="bg-secondary-700 p-6 rounded-xl">
+            <h2 class="text-2xl font-display text-text-primary mb-4">調試信息</h2>
+            <div id="debug-info" class="text-text-muted">
+                <p>請打開瀏覽器開發者工具查看控制台日誌...</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 額外的調試信息
+        setTimeout(() => {
+            const navContainer = document.getElementById('navigation-container');
+            const debugInfo = document.getElementById('debug-info');
+            
+            if (navContainer && navContainer.innerHTML.trim() !== '') {
+                debugInfo.innerHTML = `
+                    <p class="text-green-400">✅ 導航組件載入成功！</p>
+                    <p class="text-text-muted mt-2">導航HTML長度: ${navContainer.innerHTML.length} 字符</p>
+                    <p class="text-text-muted">導航容器內容:</p>
+                    <pre class="bg-gray-800 p-4 rounded mt-2 text-sm overflow-auto">${navContainer.innerHTML}</pre>
+                `;
+            } else {
+                debugInfo.innerHTML = `
+                    <p class="text-red-400">❌ 導航組件載入失敗！</p>
+                    <p class="text-text-muted mt-2">導航容器內容: "${navContainer ? navContainer.innerHTML : 'null'}"</p>
+                `;
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
